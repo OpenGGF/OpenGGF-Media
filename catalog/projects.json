@@ -236,5 +236,12 @@
     "notes": "Pacing revision (current); superseded: delivered redo 2026-11-12, production promo 2026-11-11, showcase 2026-11-10; local, sound measured only",
     "source_files": 2122,
     "catalog_entries": 1164
+  },
+  {
+    "id": "brand",
+    "title": "OpenGGF brand kit: logo, avatar, flourish and banner",
+    "notes": "Hollow-O kit of 2026-11-19 with its generator, concepts and banner recipe; rejected options external",
+    "source_files": 18,
+    "catalog_entries": 45
   }
 ]

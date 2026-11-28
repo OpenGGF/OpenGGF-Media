@@ -379,5 +379,46 @@
     "id": "mica-and-talon/revision-20261112",
     "original": "/home/farrell/scratch/agent-tmp/mt-promo-redo-20261111",
     "archive": "projects/mica-and-talon/sources/revision-20261112"
+  },
+  {
+    "id": "brand/kit",
+    "original": "/home/farrell/.t3/projects/openggf-release-promo/out/art/brand-kit",
+    "archive": "projects/brand/kit",
+    "note": "promo repo out/art/brand-kit as regenerated 2026-11-19 (hollow O); git-ignored there"
+  },
+  {
+    "id": "brand/campaign",
+    "original": "/home/farrell/code/projects/OpenGGF-Campaign/brand",
+    "archive": "projects/brand/kit",
+    "note": "only openggf-avatar-circle-1024.png comes from here; the rest of that folder is identical to brand/kit"
+  },
+  {
+    "id": "brand/tools",
+    "original": "/home/farrell/.t3/projects/openggf-release-promo/tools",
+    "archive": "projects/brand/sources/tools",
+    "note": "openggf-release-promo commit 91b4528"
+  },
+  {
+    "id": "brand/concepts",
+    "original": "/home/farrell/.t3/projects/openggf-release-promo/out/art/sol",
+    "archive": "projects/brand/sources/concepts",
+    "note": "GPT-6.1 Sol wordmark concepts, 2026-11-12"
+  },
+  {
+    "id": "brand/banner",
+    "original": "/home/farrell/scratch/agent-tmp/claude/claude-1000/-home-farrell-code-projects-OpenGGF/e941759c-e179-45cc-84a2-218fa29bce79/scratchpad/banner",
+    "archive": "projects/brand/sources/banner",
+    "note": "session scratchpad of the YouTube banner thread, 2026-11-19; may be cleaned up"
+  },
+  {
+    "id": "brand/archive",
+    "original": "(authored in this archive)",
+    "archive": "projects/brand"
+  },
+  {
+    "id": "brand/promo-art",
+    "original": "/home/farrell/.t3/projects/openggf-release-promo/out/art",
+    "archive": "projects/brand",
+    "note": "external only: rejected options and check sheets"
   }
 ]

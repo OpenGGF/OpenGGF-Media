@@ -4,7 +4,7 @@ Production sources for OpenGGF promotional reels, development highlights and mod
 showcases: plans, blueprints, capture/input scripts, edit lists, chapters,
 provenance and original DaVinci Resolve editing projects.
 
-**34 production groups · 9,937 preserved source files · approximately 196 GiB of
+**35 production groups · 9,955 preserved source files · approximately 196 GiB of
 external material catalogued.** The videos and raw captures remain external;
 this repository contains their production sources and location catalog.
 
@@ -46,6 +46,7 @@ this repository contains their production sources and location catalog.
 | [ROAD TO 9: menu evolution promo, Super Sonic, hill-climb story and readable-holds cuts](projects/menu-evolution/) | 156 | 85 |
 | [S2 Competition highlights for James (v1, v2) and "?" monitor outcomes](projects/s2-competition-highlights/) | 29 | 49 |
 | [Shared production workflows and generic reel builder](projects/shared-production/) | 5 | 0 |
+| [OpenGGF brand kit: logo, avatar, flourish and banner](projects/brand/) | 18 | 45 |
 
 The original release-reel projects cover Sonic 1, Sonic 2 and Sonic 3&K. Later
 collections cover zone bring-ups, ending sequences, Slay the Robotnik, Putt-Putt
