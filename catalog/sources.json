@@ -79547,5 +79547,149 @@
     "bytes": 786,
     "sha256": "513f7a071ce645c117ffbb8134c9b77943e49211dc774ef003b662b1b5afa6ae",
     "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-avatar-circle-1024.png",
+    "root": "brand/campaign",
+    "original_path": "openggf-avatar-circle-1024.png",
+    "bytes": 93918,
+    "sha256": "4d0ab1372429cc7bf9c885c1117ed1ca4ef1cbbcf6dd9ffa78a7ae246c3c21df",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-avatar-yellow-checker-1024.png",
+    "root": "brand/kit",
+    "original_path": "openggf-avatar-yellow-checker-1024.png",
+    "bytes": 72947,
+    "sha256": "f4316a5906b3a3aaa03923aed0c354db35b2105def25db9a536bb496b2f1d284",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-avatar-yellow-checker.svg",
+    "root": "brand/kit",
+    "original_path": "openggf-avatar-yellow-checker.svg",
+    "bytes": 10832,
+    "sha256": "da78cd8bce6ef22ed961f0bb7700b3428684eadc3c70723448fe2e2fed392678",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-flourish-idle-loop-alpha.webm",
+    "root": "brand/kit",
+    "original_path": "openggf-flourish-idle-loop-alpha.webm",
+    "bytes": 380245,
+    "sha256": "8df297a0a3ac4ed919c216a5c140445a3dfade4bdad8810ace6f907910b44b81",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-flourish-in-idle-out-alpha.webm",
+    "root": "brand/kit",
+    "original_path": "openggf-flourish-in-idle-out-alpha.webm",
+    "bytes": 654922,
+    "sha256": "04a62df1127a908580e3e2541b5aafaad8813ba626ed6bbe6788fe3d8854304e",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-flourish-in-idle-out.mp4",
+    "root": "brand/kit",
+    "original_path": "openggf-flourish-in-idle-out.mp4",
+    "bytes": 545666,
+    "sha256": "def9e97ed39e80c23a22a2290c91d506a6957c9f85f3481c520292883b2f77bb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-wordmark-2400.png",
+    "root": "brand/kit",
+    "original_path": "openggf-wordmark-2400.png",
+    "bytes": 103146,
+    "sha256": "3bffbab54a55208bb95492ba3d3551ebdd336adbcc026c042d644f4e1d0ac715",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-wordmark-flourish-animated.svg",
+    "root": "brand/kit",
+    "original_path": "openggf-wordmark-flourish-animated.svg",
+    "bytes": 179444,
+    "sha256": "92167685ed106892fd8485472c4b8c6db7f2cf87a4d20bf56e486003af5ab0d9",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-wordmark.svg",
+    "root": "brand/kit",
+    "original_path": "openggf-wordmark.svg",
+    "bytes": 12602,
+    "sha256": "2bc099602b3ca1ba0def9d581c19869e060be18ef06900a7d7dbe635d7b940d6",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/kit/openggf-youtube-banner-2048x1152.png",
+    "root": "brand/kit",
+    "original_path": "openggf-youtube-banner-2048x1152.png",
+    "bytes": 164731,
+    "sha256": "26c70fed95898d574dc97d69bbef433be0cf54e67cb4303c8cf59e672ba52336",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/tools/trace_logo.py",
+    "root": "brand/tools",
+    "original_path": "trace_logo.py",
+    "bytes": 5749,
+    "sha256": "b7093f48812b2d1907fdd1d1ce1b15b71d0e6c21f79d6883a82ceed8839e753e",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/tools/wordmark.py",
+    "root": "brand/tools",
+    "original_path": "wordmark.py",
+    "bytes": 41887,
+    "sha256": "18254aea7c1ab915e2d3e97b9ef04869b3933364eb1c41c12de5f66077cabf63",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/tools/wordmark_clean.py",
+    "root": "brand/tools",
+    "original_path": "wordmark_clean.py",
+    "bytes": 28929,
+    "sha256": "2f3b9b4a4158d0aa25cfe18e1a0dc5204e55e6f9bff360e1d13c3b72baa14e81",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/concepts/vec-c-quills-cobalt.png",
+    "root": "brand/concepts",
+    "original_path": "vec-c-quills-cobalt.png",
+    "bytes": 1296529,
+    "sha256": "c8a4a57b188881e8d506eae47f10c46616027b5df38044605de59ccbdba74dc0",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/concepts/vec-c-quills-tails.png",
+    "root": "brand/concepts",
+    "original_path": "vec-c-quills-tails.png",
+    "bytes": 1355543,
+    "sha256": "c7b2edefee9d80fc64c1c1e6a70102fb7e053345b6a1cf9fb0923faf49970f3b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/banner/banner.html",
+    "root": "brand/banner",
+    "original_path": "banner.html",
+    "bytes": 771,
+    "sha256": "c041489b92614f64d57a22ccf89816ba5a082cce47808eda132e9416dd8aa488",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/sources/banner/bg.svg",
+    "root": "brand/banner",
+    "original_path": "bg.svg",
+    "bytes": 20075,
+    "sha256": "ba38f10ea02c17823ae0e60fa96224caddbe28b27b4128d94ce5b02cc3850421",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/brand/README.md",
+    "root": "brand/archive",
+    "original_path": "README.md",
+    "bytes": 4889,
+    "sha256": "d6cb0fbbdfefc15f0a5a98fc8e0f67d638005196b6c44367b324a263b96a64cf",
+    "snapshot": "authored-in-archive"
   }
 ]
