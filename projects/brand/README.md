@@ -61,7 +61,15 @@ those at the font and at `kit/openggf-wordmark.svg` to rebuild it.
 Options shown on the way and rejected (other avatar backgrounds, the tightest fit, sunbursts, GGF beside or under
 the O) stay in the promo repo's `out/art/avatar/` and `out/art/vector/` and are listed in the external catalog.
 
-## Licence
+## Ownership
 
-None chosen yet for this artwork (2026-11-28). The engine is GPL-3.0-only; whether these follow it or take a
-licence written for art is the owner's decision.
+The OpenGGF project owns these graphics: the wordmark's letters, colours and layout, the avatar's composition and
+checker, the banner, and the animation work.
+
+The OpenGGF project makes no claim to the quill and twin-tail motifs. They nod to Sega's characters, and
+Sonic the Hedgehog, Miles "Tails" Prower and related marks belong to Sega. This is why the plain wordmark is the logo
+and the motifs appear only in the animated flourish and the avatar. Nothing in this folder should be offered as
+granting rights to them.
+
+No licence has been chosen for this artwork yet (2026-11-28). The engine is GPL-3.0-only. Whether this artwork
+follows the engine's licence or takes a licence written for art is the owner's decision.
