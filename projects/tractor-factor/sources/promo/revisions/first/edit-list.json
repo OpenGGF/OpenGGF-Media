@@ -1,0 +1,658 @@
+{
+  "title": "Tractor Factor | Roadworthy?",
+  "engine": "6884299450f10138f80c3dece22bf168e45c3672",
+  "brand_base": "2a915fb3c52f4f119ffcc1e29327ad38a7189d04",
+  "frames": 4392,
+  "fps": 60,
+  "frame_range": "zero based, half open",
+  "pacing": {
+    "duration": 73.2,
+    "mean_shot_seconds": 3.486,
+    "cuts_per_20s_peak": 8,
+    "cuts": [
+      259,
+      517,
+      724,
+      790,
+      905,
+      1142,
+      1186,
+      1293,
+      1682,
+      1940,
+      2199,
+      2458,
+      2716,
+      2975,
+      3136,
+      3314,
+      3492,
+      3675,
+      3867,
+      4321
+    ]
+  },
+  "chapters": [
+    {
+      "frame": 0,
+      "name": "This way up"
+    },
+    {
+      "frame": 517,
+      "name": "Ring for service"
+    },
+    {
+      "frame": 905,
+      "name": "Emergency duck"
+    },
+    {
+      "frame": 1293,
+      "name": "Optional extras"
+    },
+    {
+      "frame": 1682,
+      "name": "Crop circles"
+    },
+    {
+      "frame": 1940,
+      "name": "One World Tour"
+    },
+    {
+      "frame": 2199,
+      "name": "Stay in the field"
+    },
+    {
+      "frame": 2975,
+      "name": "The driving test"
+    },
+    {
+      "frame": 3492,
+      "name": "Second opinion"
+    },
+    {
+      "frame": 3867,
+      "name": "Tractor Factor"
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 259,
+      "name": "thisWayUp",
+      "clip": "bare",
+      "src": 2124,
+      "proof": "An honest shipping label, slaved to the grounded angle through one whole loop.",
+      "transition": "cut",
+      "seconds": 4.316667,
+      "picture_handle": 0,
+      "at_seconds": 0.0,
+      "source_seconds": 35.4,
+      "picture": [
+        {
+          "label": "thisWayUp",
+          "name": "bare",
+          "at": 0,
+          "from_frame": 2124,
+          "end_exclusive": 2383,
+          "source_start_s": 35.4,
+          "source_end_s": 39.716667
+        }
+      ]
+    },
+    {
+      "start": 259,
+      "end": 517,
+      "name": "brand",
+      "clip": "orchard",
+      "src": 12,
+      "proof": "Title slams down over the moving sunset. The film number replaces the press prompt.",
+      "transition": "slam",
+      "seconds": 4.3,
+      "picture_handle": 17,
+      "at_seconds": 4.316667,
+      "source_seconds": 0.2,
+      "picture": [
+        {
+          "label": "brand",
+          "name": "orchard",
+          "at": 259,
+          "from_frame": 12,
+          "end_exclusive": 287,
+          "source_start_s": 0.2,
+          "source_end_s": 4.783333
+        }
+      ]
+    },
+    {
+      "start": 517,
+      "end": 905,
+      "name": "service",
+      "clip": "palm",
+      "src": 421,
+      "proof": "Five actual pickups, one call-out, one corn drill and the vertical exit.",
+      "transition": "wipe",
+      "seconds": 6.466667,
+      "picture_handle": 17,
+      "at_seconds": 8.616667,
+      "source_seconds": 7.016667,
+      "lens_cuts": [
+        724,
+        790
+      ],
+      "picture": [
+        {
+          "label": "service",
+          "name": "palm",
+          "at": 517,
+          "from_frame": 421,
+          "end_exclusive": 826,
+          "source_start_s": 7.016667,
+          "source_end_s": 13.766667
+        }
+      ]
+    },
+    {
+      "start": 905,
+      "end": 1293,
+      "name": "horn",
+      "clip": "double",
+      "src": 1625,
+      "proof": "The selector moves to Emergency duck. Tails fits it. The horn answers.",
+      "transition": "wipe",
+      "seconds": 6.466667,
+      "picture_handle": 17,
+      "at_seconds": 15.083333,
+      "source_seconds": 27.083333,
+      "lens_cuts": [
+        1142,
+        1186
+      ],
+      "picture": [
+        {
+          "label": "horn",
+          "name": "double",
+          "at": 905,
+          "from_frame": 1625,
+          "end_exclusive": 2030,
+          "source_start_s": 27.083333,
+          "source_end_s": 33.833333
+        }
+      ]
+    },
+    {
+      "start": 1293,
+      "end": 1682,
+      "name": "catalogue",
+      "clip": "studio",
+      "src": 0,
+      "proof": "A real preview model gains six successive parts. Two choices in each slot give 64 builds.",
+      "transition": "wipe",
+      "seconds": 6.483333,
+      "picture_handle": 17,
+      "at_seconds": 21.55,
+      "source_seconds": 0.0
+    },
+    {
+      "start": 1682,
+      "end": 1940,
+      "name": "circles",
+      "clip": "spring",
+      "src": 1650,
+      "proof": "The signed ground turn closes a Green Hill loop. A level five Crop Circle awards five rings.",
+      "transition": "wipe",
+      "seconds": 4.3,
+      "picture_handle": 52,
+      "at_seconds": 28.033333,
+      "source_seconds": 27.5,
+      "picture": [
+        {
+          "label": "circles",
+          "name": "spring",
+          "at": 1682,
+          "from_frame": 1650,
+          "end_exclusive": 1960,
+          "source_start_s": 27.5,
+          "source_end_s": 32.666667
+        }
+      ]
+    },
+    {
+      "start": 1940,
+      "end": 2199,
+      "name": "quartet",
+      "clip": "croft",
+      "src": 820,
+      "proof": "Green Hill, Chemical Plant, Angel Island and Stardust Speedway. Four games in one World Tour.",
+      "transition": "grid",
+      "seconds": 4.316667,
+      "picture_handle": 17,
+      "at_seconds": 32.333333,
+      "source_seconds": 13.666667,
+      "picture": [
+        {
+          "label": "SONIC 1",
+          "name": "croft",
+          "at": 1940,
+          "from_frame": 820,
+          "end_exclusive": 1096,
+          "source_start_s": 13.666667,
+          "source_end_s": 18.266667
+        },
+        {
+          "label": "SONIC 2",
+          "name": "factory",
+          "at": 1952,
+          "from_frame": 452,
+          "end_exclusive": 716,
+          "source_start_s": 7.533333,
+          "source_end_s": 11.933333
+        },
+        {
+          "label": "SONIC 3 & KNUCKLES",
+          "name": "island",
+          "at": 1964,
+          "from_frame": 346,
+          "end_exclusive": 598,
+          "source_start_s": 5.766667,
+          "source_end_s": 9.966667
+        },
+        {
+          "label": "SONIC CD",
+          "name": "stars",
+          "at": 1976,
+          "from_frame": 404,
+          "end_exclusive": 644,
+          "source_start_s": 6.733333,
+          "source_end_s": 10.733333
+        }
+      ]
+    },
+    {
+      "start": 2199,
+      "end": 2458,
+      "name": "snow",
+      "clip": "chalet",
+      "src": 399,
+      "proof": "IceCap on the snowboard run. A straightforward instruction.",
+      "transition": "wipe",
+      "seconds": 4.316667,
+      "picture_handle": 0,
+      "at_seconds": 36.65,
+      "source_seconds": 6.65,
+      "picture": [
+        {
+          "label": "snow",
+          "name": "chalet",
+          "at": 2199,
+          "from_frame": 399,
+          "end_exclusive": 658,
+          "source_start_s": 6.65,
+          "source_end_s": 10.966667
+        }
+      ]
+    },
+    {
+      "start": 2458,
+      "end": 2716,
+      "name": "flight",
+      "clip": "plane",
+      "src": 419,
+      "proof": "The tyres are on the wing. The field is somewhere below.",
+      "transition": "cut",
+      "seconds": 4.3,
+      "picture_handle": 0,
+      "at_seconds": 40.966667,
+      "source_seconds": 6.983333,
+      "picture": [
+        {
+          "label": "flight",
+          "name": "plane",
+          "at": 2458,
+          "from_frame": 419,
+          "end_exclusive": 677,
+          "source_start_s": 6.983333,
+          "source_end_s": 11.283333
+        }
+      ]
+    },
+    {
+      "start": 2716,
+      "end": 2975,
+      "name": "orbit",
+      "clip": "vacuum",
+      "src": 826,
+      "proof": "A Helicopter hen above the atmosphere. This will come up at inspection.",
+      "transition": "cut",
+      "seconds": 4.316667,
+      "picture_handle": 17,
+      "at_seconds": 45.266667,
+      "source_seconds": 13.766667,
+      "picture": [
+        {
+          "label": "orbit",
+          "name": "vacuum",
+          "at": 2716,
+          "from_frame": 826,
+          "end_exclusive": 1102,
+          "source_start_s": 13.766667,
+          "source_end_s": 18.366667
+        }
+      ]
+    },
+    {
+      "start": 2975,
+      "end": 3492,
+      "name": "finish",
+      "clip": "spring",
+      "src": 2260,
+      "proof": "The signpost spins. Sonic has passed. Two lens cuts keep the native spin continuous.",
+      "transition": "wipe",
+      "seconds": 8.616667,
+      "picture_handle": 0,
+      "at_seconds": 49.583333,
+      "source_seconds": 37.666667,
+      "lens_cuts": [
+        3136,
+        3314
+      ],
+      "picture": [
+        {
+          "label": "finish",
+          "name": "spring",
+          "at": 2975,
+          "from_frame": 2260,
+          "end_exclusive": 2777,
+          "source_start_s": 37.666667,
+          "source_end_s": 46.283333
+        }
+      ]
+    },
+    {
+      "start": 3492,
+      "end": 3675,
+      "name": "inspect",
+      "clip": "spring",
+      "src": 3146,
+      "proof": "Knuckles begs to differ. Both flat honks and the live verdict stay in.",
+      "transition": "cut",
+      "seconds": 3.05,
+      "picture_handle": 0,
+      "at_seconds": 58.2,
+      "source_seconds": 52.433333,
+      "picture": [
+        {
+          "label": "inspect",
+          "name": "spring",
+          "at": 3492,
+          "from_frame": 3146,
+          "end_exclusive": 3329,
+          "source_start_s": 52.433333,
+          "source_end_s": 55.483333
+        }
+      ]
+    },
+    {
+      "start": 3675,
+      "end": 3867,
+      "name": "retest",
+      "clip": "spring",
+      "src": 3561,
+      "proof": "Green Hill Act 2, same driver back at level one.",
+      "transition": "flash",
+      "seconds": 3.2,
+      "picture_handle": 17,
+      "at_seconds": 61.25,
+      "source_seconds": 59.35,
+      "picture": [
+        {
+          "label": "retest",
+          "name": "spring",
+          "at": 3675,
+          "from_frame": 3561,
+          "end_exclusive": 3770,
+          "source_start_s": 59.35,
+          "source_end_s": 62.833333
+        }
+      ]
+    },
+    {
+      "start": 3867,
+      "end": 4321,
+      "name": "credits",
+      "clip": "studio",
+      "src": 0,
+      "proof": "The farm, both runaway wheels, the animated OpenGGF mark, status and source.",
+      "transition": "wipe",
+      "seconds": 7.566667,
+      "picture_handle": 0,
+      "at_seconds": 64.45,
+      "source_seconds": 0.0
+    },
+    {
+      "start": 4321,
+      "end": 4392,
+      "name": "duck",
+      "clip": "studio",
+      "src": 0,
+      "proof": "One part still works.",
+      "transition": "cut",
+      "seconds": 1.183333,
+      "picture_handle": 0,
+      "at_seconds": 72.016667,
+      "source_seconds": 0.0
+    }
+  ],
+  "events": [
+    {
+      "at": 163,
+      "clip": "bare",
+      "source_frame": 2287,
+      "action": "Emerald Hill loop",
+      "observed": {
+        "circle": 72,
+        "air": 0,
+        "guards": 1,
+        "installed": 3
+      }
+    },
+    {
+      "at": 711,
+      "clip": "palm",
+      "source_frame": 615,
+      "action": "First call",
+      "observed": {
+        "collected": 5,
+        "visit": 0
+      }
+    },
+    {
+      "at": 748,
+      "clip": "palm",
+      "source_frame": 652,
+      "action": "Corn drill",
+      "observed": {
+        "visit": 37,
+        "installed": 1,
+        "part": 0,
+        "cover": 0
+      }
+    },
+    {
+      "at": 763,
+      "clip": "palm",
+      "source_frame": 667,
+      "action": "Approval sparkle",
+      "observed": {
+        "visit": 52
+      }
+    },
+    {
+      "at": 1035,
+      "clip": "double",
+      "source_frame": 1755,
+      "action": "Parts menu opens",
+      "observed": {
+        "choosing": 1,
+        "cover": 0
+      }
+    },
+    {
+      "at": 1068,
+      "clip": "double",
+      "source_frame": 1788,
+      "action": "Choose Emergency duck",
+      "observed": {
+        "choosing": 1,
+        "cover": 1
+      }
+    },
+    {
+      "at": 1154,
+      "clip": "double",
+      "source_frame": 1874,
+      "action": "Duck fitted",
+      "observed": {
+        "visit": 37,
+        "installed": 3,
+        "part": 2,
+        "cover": 1
+      }
+    },
+    {
+      "at": 1177,
+      "clip": "double",
+      "source_frame": 1897,
+      "action": "First quack",
+      "observed": {
+        "visit": 60,
+        "part": 2,
+        "cover": 1
+      }
+    },
+    {
+      "at": 1827,
+      "clip": "spring",
+      "source_frame": 1795,
+      "action": "Before circle",
+      "observed": {
+        "rings": 50,
+        "turn": -220
+      }
+    },
+    {
+      "at": 1828,
+      "clip": "spring",
+      "source_frame": 1796,
+      "action": "Five bonus rings",
+      "observed": {
+        "rings": 55,
+        "circle": 72,
+        "air": 0,
+        "installed": 4
+      }
+    },
+    {
+      "at": 2314,
+      "clip": "chalet",
+      "source_frame": 514,
+      "action": "Snowbound service",
+      "observed": {
+        "visit": 37,
+        "installed": 1
+      }
+    },
+    {
+      "at": 2582,
+      "clip": "plane",
+      "source_frame": 543,
+      "action": "Third airborne pickup",
+      "observed": {
+        "collected": 3
+      }
+    },
+    {
+      "at": 2790,
+      "clip": "vacuum",
+      "source_frame": 900,
+      "action": "Helicopter hen in orbit",
+      "observed": {
+        "installed": 5,
+        "part": 4,
+        "cover": 1
+      }
+    },
+    {
+      "at": 3142,
+      "clip": "spring",
+      "source_frame": 2427,
+      "action": "Signpost approach",
+      "observed": {
+        "act": 0,
+        "installed": 5,
+        "part": 4,
+        "cover": 1
+      }
+    },
+    {
+      "at": 3413,
+      "clip": "spring",
+      "source_frame": 2698,
+      "action": "Pass card visible",
+      "observed": {
+        "act": 0,
+        "rings": 76
+      }
+    },
+    {
+      "at": 3492,
+      "clip": "spring",
+      "source_frame": 3146,
+      "action": "Inspection begins",
+      "observed": {
+        "page": "INSPECTION",
+        "inspection": 1
+      }
+    },
+    {
+      "at": 3546,
+      "clip": "spring",
+      "source_frame": 3200,
+      "action": "Impact",
+      "observed": {
+        "page": "INSPECTION",
+        "inspection": 55,
+        "part": 4,
+        "cover": 1
+      }
+    },
+    {
+      "at": 3570,
+      "clip": "spring",
+      "source_frame": 3224,
+      "action": "First honk",
+      "observed": {
+        "inspection": 79
+      }
+    },
+    {
+      "at": 3595,
+      "clip": "spring",
+      "source_frame": 3249,
+      "action": "Second honk",
+      "observed": {
+        "inspection": 104
+      }
+    },
+    {
+      "at": 3675,
+      "clip": "spring",
+      "source_frame": 3561,
+      "action": "Act 2, bare tractor",
+      "observed": {
+        "act": 1,
+        "installed": 0,
+        "collected": 0
+      }
+    }
+  ]
+}

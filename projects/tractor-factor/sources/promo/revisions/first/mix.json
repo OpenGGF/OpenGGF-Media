@@ -1,0 +1,369 @@
+{
+  "hz": 48000,
+  "samples_per_channel": 3513600,
+  "pre_encode": {
+    "lufs": -15.6,
+    "range_lu": 4.2,
+    "dbtp": -2.3,
+    "gain_db": 8.1,
+    "maximum_reduction_db": 2.82
+  },
+  "stems": [
+    {
+      "take": "bare",
+      "from_frame": 2124,
+      "to_frame_exclusive": 2383,
+      "at_frame": 0,
+      "shot": "thisWayUp",
+      "dbfs": -29.22
+    },
+    {
+      "take": "palm",
+      "from_frame": 421,
+      "to_frame_exclusive": 809,
+      "at_frame": 517,
+      "shot": "service",
+      "dbfs": -31.07
+    },
+    {
+      "take": "double",
+      "from_frame": 1625,
+      "to_frame_exclusive": 2013,
+      "at_frame": 905,
+      "shot": "horn",
+      "dbfs": -31.05
+    },
+    {
+      "take": "spring",
+      "from_frame": 1650,
+      "to_frame_exclusive": 1908,
+      "at_frame": 1682,
+      "shot": "circles",
+      "dbfs": -31.58
+    },
+    {
+      "take": "croft",
+      "from_frame": 820,
+      "to_frame_exclusive": 1079,
+      "at_frame": 1940,
+      "shot": "quartet",
+      "dbfs": -32.32
+    },
+    {
+      "take": "chalet",
+      "from_frame": 399,
+      "to_frame_exclusive": 658,
+      "at_frame": 2199,
+      "shot": "snow",
+      "dbfs": -28.97
+    },
+    {
+      "take": "plane",
+      "from_frame": 419,
+      "to_frame_exclusive": 677,
+      "at_frame": 2458,
+      "shot": "flight",
+      "dbfs": -33.7
+    },
+    {
+      "take": "vacuum",
+      "from_frame": 826,
+      "to_frame_exclusive": 1085,
+      "at_frame": 2716,
+      "shot": "orbit",
+      "dbfs": -32.57
+    },
+    {
+      "take": "spring",
+      "from_frame": 2260,
+      "to_frame_exclusive": 2777,
+      "at_frame": 2975,
+      "shot": "finish",
+      "dbfs": -32.8
+    },
+    {
+      "take": "spring",
+      "from_frame": 3146,
+      "to_frame_exclusive": 3329,
+      "at_frame": 3492,
+      "shot": "inspect",
+      "dbfs": -27.94
+    },
+    {
+      "take": "spring",
+      "from_frame": 3561,
+      "to_frame_exclusive": 3753,
+      "at_frame": 3675,
+      "shot": "retest",
+      "dbfs": -33.44
+    }
+  ],
+  "editorial_cues": [
+    {
+      "frame": 0,
+      "cue": "ignition",
+      "role": "Packing label enters",
+      "rms_db": -28.4,
+      "bed_db": -33.3
+    },
+    {
+      "frame": 190,
+      "cue": "thud",
+      "role": "Loop passed",
+      "rms_db": -25,
+      "bed_db": -32.15
+    },
+    {
+      "frame": 259,
+      "cue": "c3",
+      "role": "Title reveal",
+      "rms_db": -28.8,
+      "bed_db": -34.2
+    },
+    {
+      "frame": 279,
+      "cue": "e4",
+      "role": "Safety strip locks",
+      "rms_db": -27,
+      "bed_db": -33.68
+    },
+    {
+      "frame": 519,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -27.77
+    },
+    {
+      "frame": 907,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -27.16
+    },
+    {
+      "frame": 1295,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -28.06
+    },
+    {
+      "frame": 1684,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -27.79
+    },
+    {
+      "frame": 2201,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -27.49
+    },
+    {
+      "frame": 2977,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -32.09
+    },
+    {
+      "frame": 3869,
+      "cue": "ab",
+      "role": "Colour bands",
+      "rms_db": -31.5,
+      "bed_db": -28.69
+    },
+    {
+      "frame": 1326,
+      "cue": "ratchet",
+      "role": "Catalogue part 1",
+      "rms_db": -28.7,
+      "bed_db": -27.88
+    },
+    {
+      "frame": 1358,
+      "cue": "ratchet",
+      "role": "Catalogue part 2",
+      "rms_db": -28.7,
+      "bed_db": -28.11
+    },
+    {
+      "frame": 1390,
+      "cue": "ratchet",
+      "role": "Catalogue part 3",
+      "rms_db": -28.7,
+      "bed_db": -29.06
+    },
+    {
+      "frame": 1423,
+      "cue": "ratchet",
+      "role": "Catalogue part 4",
+      "rms_db": -28.7,
+      "bed_db": -26.45
+    },
+    {
+      "frame": 1455,
+      "cue": "ratchet",
+      "role": "Catalogue part 5",
+      "rms_db": -28.7,
+      "bed_db": -28.21
+    },
+    {
+      "frame": 1487,
+      "cue": "ratchet",
+      "role": "Catalogue part 6",
+      "rms_db": -28.7,
+      "bed_db": -27.98
+    },
+    {
+      "frame": 1496,
+      "cue": "oink",
+      "role": "Flying pig",
+      "rms_db": -28.2,
+      "bed_db": -29.91
+    },
+    {
+      "frame": 1554,
+      "cue": "thud",
+      "role": "Warranty stamp",
+      "rms_db": -24,
+      "bed_db": -30.21
+    },
+    {
+      "frame": 1952,
+      "cue": "e4",
+      "role": "Tour pane 1",
+      "rms_db": -28.5,
+      "bed_db": -31.11
+    },
+    {
+      "frame": 1964,
+      "cue": "e4",
+      "role": "Tour pane 2",
+      "rms_db": -28.5,
+      "bed_db": -35.01
+    },
+    {
+      "frame": 1976,
+      "cue": "e4",
+      "role": "Tour pane 3",
+      "rms_db": -28.5,
+      "bed_db": -32.93
+    },
+    {
+      "frame": 1988,
+      "cue": "e4",
+      "role": "Tour pane 4",
+      "rms_db": -28.5,
+      "bed_db": -29.01
+    },
+    {
+      "frame": 2049,
+      "cue": "ba",
+      "role": "World Tour banner",
+      "rms_db": -30,
+      "bed_db": -34.61
+    },
+    {
+      "frame": 2577,
+      "cue": "cursor",
+      "role": "Field sign",
+      "rms_db": -28,
+      "bed_db": -30.12
+    },
+    {
+      "frame": 2735,
+      "cue": "cursor",
+      "role": "Locator",
+      "rms_db": -28,
+      "bed_db": -31.7
+    },
+    {
+      "frame": 3314,
+      "cue": "c3",
+      "role": "Pass rosette",
+      "rms_db": -30.2,
+      "bed_db": -29.55
+    },
+    {
+      "frame": 3675,
+      "cue": "ignition",
+      "role": "Back to level one",
+      "rms_db": -25.5,
+      "bed_db": -26.92
+    },
+    {
+      "frame": 3883,
+      "cue": "ba",
+      "role": "Logo settles",
+      "rms_db": -28,
+      "bed_db": -30.53
+    },
+    {
+      "frame": 3954,
+      "cue": "thud",
+      "role": "Loose rear wheel",
+      "rms_db": -27.2,
+      "bed_db": -29.72
+    },
+    {
+      "frame": 3983,
+      "cue": "thud",
+      "role": "Loose rear wheel",
+      "rms_db": -29.9,
+      "bed_db": -27.11
+    },
+    {
+      "frame": 4003,
+      "cue": "thud",
+      "role": "Loose rear wheel",
+      "rms_db": -32.6,
+      "bed_db": -32.08
+    },
+    {
+      "frame": 4139,
+      "cue": "thud",
+      "role": "Loose front wheel",
+      "rms_db": -27.2,
+      "bed_db": -29.54
+    },
+    {
+      "frame": 4162,
+      "cue": "thud",
+      "role": "Loose front wheel",
+      "rms_db": -29.9,
+      "bed_db": -29.5
+    },
+    {
+      "frame": 4178,
+      "cue": "thud",
+      "role": "Loose front wheel",
+      "rms_db": -32.6,
+      "bed_db": -25.19
+    },
+    {
+      "frame": 4331,
+      "cue": "quack",
+      "role": "Still under warranty",
+      "rms_db": -23.9,
+      "bed_db": null
+    }
+  ],
+  "music": [
+    {
+      "file": "audio/s2-music-94-paced.wav",
+      "start": 0,
+      "source": 0,
+      "frames": 3492
+    },
+    {
+      "file": "takes/dance/sfx.wav",
+      "start": 3675,
+      "source": 191,
+      "frames": 600
+    }
+  ]
+}

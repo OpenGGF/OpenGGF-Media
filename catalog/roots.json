@@ -420,5 +420,10 @@
     "original": "/home/farrell/.t3/projects/openggf-release-promo/out/art",
     "archive": "projects/brand",
     "note": "external only: rejected options and check sheets"
+  },
+  {
+    "id": "tractor-factor/promo",
+    "original": "~/Videos/OGGF/tractor-factor-promo",
+    "archive": "projects/tractor-factor/sources/promo"
   }
 ]
