@@ -1,0 +1,54 @@
+;FFMETADATA1
+title=Tractor Factor | Roadworthy?
+artist=OpenGGF
+comment=Farm Safety Film No. 01. Controller footage of the Tractor Factor example mod.
+[CHAPTER]
+TIMEBASE=1/60
+START=0
+END=517
+title=This way up
+[CHAPTER]
+TIMEBASE=1/60
+START=517
+END=905
+title=Ring for service
+[CHAPTER]
+TIMEBASE=1/60
+START=905
+END=1293
+title=Emergency duck
+[CHAPTER]
+TIMEBASE=1/60
+START=1293
+END=1682
+title=Optional extras
+[CHAPTER]
+TIMEBASE=1/60
+START=1682
+END=1940
+title=Crop circles
+[CHAPTER]
+TIMEBASE=1/60
+START=1940
+END=2199
+title=One World Tour
+[CHAPTER]
+TIMEBASE=1/60
+START=2199
+END=2975
+title=Stay in the field
+[CHAPTER]
+TIMEBASE=1/60
+START=2975
+END=3492
+title=The driving test
+[CHAPTER]
+TIMEBASE=1/60
+START=3492
+END=3867
+title=Second opinion
+[CHAPTER]
+TIMEBASE=1/60
+START=3867
+END=4392
+title=Tractor Factor

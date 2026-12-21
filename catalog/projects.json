@@ -243,5 +243,12 @@
     "notes": "Hollow-O kit of 2026-11-19 with its generator, concepts and banner recipe; rejected options external",
     "source_files": 18,
     "catalog_entries": 45
+  },
+  {
+    "id": "tractor-factor",
+    "title": "Tractor Factor · Roadworthy?",
+    "notes": "Farm safety film, 73.2 s. Signpost cut at ff0f508f7a with 17 controller recipes and four finish checks. Original cut at 6884299450 with 28 recipes and first workprint. Audio measured only.",
+    "source_files": 108,
+    "catalog_entries": 254
   }
 ]

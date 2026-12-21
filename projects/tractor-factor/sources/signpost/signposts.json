@@ -1,0 +1,46 @@
+{
+  "pattern_sha256": "8546d64c56600ea4cf29d8680158700845be0ba3295bd149a27fc22e9d8684e0",
+  "visible_pixels": 1440,
+  "captures": [
+    {
+      "take": "spring",
+      "frame": 2581,
+      "board_xy": [
+        137,
+        146
+      ],
+      "rgb_sha256": "784dd3e7b681371f8a088522cc0b1a141c8728fa1e4b035ed74ec93afc5c29e6",
+      "inspection_frame": 3146
+    },
+    {
+      "take": "double",
+      "frame": 3710,
+      "board_xy": [
+        136,
+        135
+      ],
+      "rgb_sha256": "98ee9d7a324704abc8bf161782d7252fad5203657a80c020cc18994e8f013acf",
+      "inspection_frame": 4347
+    },
+    {
+      "take": "bounce",
+      "frame": 5665,
+      "board_xy": [
+        175,
+        135
+      ],
+      "rgb_sha256": "3dc4bae35bd29a860fcf601a1b078fa7c8cece498e5dcb09d0bf982c07223612",
+      "inspection_frame": 6246
+    },
+    {
+      "take": "coastcd",
+      "frame": 3240,
+      "board_xy": [
+        137,
+        124
+      ],
+      "rgb_sha256": "784dd3e7b681371f8a088522cc0b1a141c8728fa1e4b035ed74ec93afc5c29e6",
+      "inspection_frame": 3830
+    }
+  ]
+}

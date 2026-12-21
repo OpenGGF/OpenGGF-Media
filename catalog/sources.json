@@ -79691,5 +79691,869 @@
     "bytes": 5454,
     "sha256": "c81a0d756829e9ff2efb3e5623de2c328446e702950534c5fc2580a7b739f22b",
     "snapshot": "authored-in-archive"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/Letterpress.java",
+    "root": "tractor-factor/promo",
+    "original_path": "Letterpress.java",
+    "bytes": 5398,
+    "sha256": "cd0f9adf7379cc4d4c8d12db71b7415fc357a6f5b874316b4438ebdc24c2efd4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/README.md",
+    "root": "tractor-factor/promo",
+    "original_path": "README.md",
+    "bytes": 10761,
+    "sha256": "4b7ccb4e0d9c8a3eb6e5fe97a78c527f9cddbd88b0f8c373c0c19dde6c2a3ec9",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/SafetyFilm.java",
+    "root": "tractor-factor/promo",
+    "original_path": "SafetyFilm.java",
+    "bytes": 10981,
+    "sha256": "1ba54f4c6eb860a7e8972a9b5712de5739f3838b2c9e16f6b22f5c853c74082e",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/audit.py",
+    "root": "tractor-factor/promo",
+    "original_path": "audit.py",
+    "bytes": 11914,
+    "sha256": "168d811f705d293f62da4c8789eab733bc0ae9a0c1e8d3e0baaa26b04cb67638",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/boards.py",
+    "root": "tractor-factor/promo",
+    "original_path": "boards.py",
+    "bytes": 1928,
+    "sha256": "7e7e931cfcab0ead08852b627034dd7ed65874700378cfcc566edca9f08a42fb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/capture.sh",
+    "root": "tractor-factor/promo",
+    "original_path": "capture.sh",
+    "bytes": 1518,
+    "sha256": "da4781edaa1b50644397ef4d377b4e4f1b3722b06dd2b14f31e8ae87437bece2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/chapters.ffmeta",
+    "root": "tractor-factor/promo",
+    "original_path": "chapters.ffmeta",
+    "bytes": 796,
+    "sha256": "aa35f285aa64b638d9e9451493d5f69e0e72b1c9be84d1d8c28e36a18d0f68c4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/edit-list.json",
+    "root": "tractor-factor/promo",
+    "original_path": "edit-list.json",
+    "bytes": 17855,
+    "sha256": "b572b2b8500f0ea76191d61e4bc4558dcb17e777c120f99b4ecadfcd0877dc37",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/edit.py",
+    "root": "tractor-factor/promo",
+    "original_path": "edit.py",
+    "bytes": 35531,
+    "sha256": "890b1344912b9064119c98ea71517c56737182c58268b491ed55f42779259451",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/effects.en.srt",
+    "root": "tractor-factor/promo",
+    "original_path": "effects.en.srt",
+    "bytes": 1320,
+    "sha256": "2831a01f60d6e69ebd79c266992d7c3c7a8d5b930791b8133e46be41169a9dab",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/acres.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/acres.txt",
+    "bytes": 112,
+    "sha256": "77960c3353e70c324618965e29d72082fefa09a578e9c5dec779e6b266a60f3c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/bare.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/bare.txt",
+    "bytes": 49,
+    "sha256": "c836b3588da6f9a03e937b5b2aeec75b0d7387e3d3cc72251e1d03e841a7cd51",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/bumper.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/bumper.txt",
+    "bytes": 101,
+    "sha256": "c2c39266591d745f383a9f855eef10783d2df1316dd2f190f85217121617965a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/chalet.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/chalet.txt",
+    "bytes": 34,
+    "sha256": "dfc62900a2fb3ed52a52ecd2af7c74e65b1ac93823c63e35ca74d8249cab39ef",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/chop.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/chop.txt",
+    "bytes": 116,
+    "sha256": "7cf0681625b5520f179a97ab29a99264a6b57699f1d4d320a22ebbfdc05604f9",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/croft.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/croft.txt",
+    "bytes": 114,
+    "sha256": "a3430564abff27635ff966802b8c8d3f2d9463e85ca1c89b40c06023742dd3d1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/dairy.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/dairy.txt",
+    "bytes": 55,
+    "sha256": "9886bee6a100ff68241eb7efe451212cfaed9225db66f3e8a7caa424ec3f15d9",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/dance.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/dance.txt",
+    "bytes": 36,
+    "sha256": "9d7187b8373560fed934b3e9613e321a414953db6a80e0604e8f73214f40e0a8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/double.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/double.txt",
+    "bytes": 44,
+    "sha256": "6a90b2bf3ea10494d37894593b496c97b30210729a212942760c140edeba2e2a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/duster.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/duster.txt",
+    "bytes": 69,
+    "sha256": "75ef296122e82540b0cc38b3252f5554201397965805e8e24c55ab1f59909761",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/factory.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/factory.txt",
+    "bytes": 42,
+    "sha256": "574066e41337d70e44d92dd62cac3ac6e7e7598809129720e0664674856bd05b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/harrow.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/harrow.txt",
+    "bytes": 112,
+    "sha256": "27ceff65d6fbd00cd11e6723ac96d599a5ee31a59be25fc47b55e88fd5f0ba29",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/hilltop.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/hilltop.txt",
+    "bytes": 80,
+    "sha256": "bded24b638390514eef4605514529d2c06b0d570529ec739511c11111bcbb7b1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/island.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/island.txt",
+    "bytes": 41,
+    "sha256": "905be0ef0b46baedec853c8f661d037bc5ca595bc3f50d62aff21ebc1d91e2c8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/meadow.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/meadow.txt",
+    "bytes": 63,
+    "sha256": "381f3469c653f73a0df1bd75f3fa19633991bb56c2afb7ffe33bc3077e85ea71",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/orbit.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/orbit.txt",
+    "bytes": 43,
+    "sha256": "14db23da4c3a3777ec660698cdee5ac7d206818bbec39369eae6b3e45247fbe5",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/orchard.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/orchard.txt",
+    "bytes": 39,
+    "sha256": "ccc3ca8c265a69d5841efa7c8da325229b15508edf6fd6224bd9b1c7dcd58827",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/palm.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/palm.txt",
+    "bytes": 43,
+    "sha256": "cf221ac5419d8c8ad5529a69910b681ec910aaa7a4218c849e6d2aaf1df6724a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/pig.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/pig.txt",
+    "bytes": 82,
+    "sha256": "ee0ec6ac48eaf3748e1779486b2c8406ed5adeb4bd5b35102766adafadd8298e",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/pinball.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/pinball.txt",
+    "bytes": 40,
+    "sha256": "609c2380da3f60a09d5c061595764dbf0482b926ca352fd8ca22c5b18823a8d1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/plane.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/plane.txt",
+    "bytes": 36,
+    "sha256": "00b95af1502cae62cd6643a3291379e91f1693bb76cd1e1a041c0f4f2ad7e762",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/quartz.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/quartz.txt",
+    "bytes": 43,
+    "sha256": "42328e1d6f3a9b1992d7aaf5f3983eae8493e057d2d69f3ad286965895711b73",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/spring.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/spring.txt",
+    "bytes": 112,
+    "sha256": "851c3d4650bf856528d46950eb1cb6a8040b23a802f70decf01ee874d222fb4d",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/stars.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/stars.txt",
+    "bytes": 45,
+    "sha256": "a4d1d883bd830d21fa2d273c2019d3e67ab9cf7ce4780c68a483ef835caf4f39",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/trough.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/trough.txt",
+    "bytes": 114,
+    "sha256": "2848f1fe7002fa3780e4374dcf2274749732a75488364853b4223e46c0205c79",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/truffle.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/truffle.txt",
+    "bytes": 41,
+    "sha256": "e81ee6f4fae4c4e16cf362d77afd3765e34a2803abf6d79b1c17bbc7405fd58f",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/vacuum.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/vacuum.txt",
+    "bytes": 41,
+    "sha256": "8de67205d11ed1bf01c81e9723fe4276fbcdb92277a1ce56b29c89f649882cd1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inputs/yolk.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "inputs/yolk.txt",
+    "bytes": 114,
+    "sha256": "9e3ae94ea09c293c886fc9150c100d93e3869c028190b881507bf0dca25a682b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/inventory.json",
+    "root": "tractor-factor/promo",
+    "original_path": "inventory.json",
+    "bytes": 26820,
+    "sha256": "c5d120eca7ca4f91cffcfd4698421110bc40db8402ca9190bd56695b274b1d29",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/masters/SHA256SUMS",
+    "root": "tractor-factor/promo",
+    "original_path": "masters/SHA256SUMS",
+    "bytes": 266,
+    "sha256": "d8ea7fb6d707442d78f4c97f936e4da9e179f40595b42c9921e74728ee106b14",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/mix.json",
+    "root": "tractor-factor/promo",
+    "original_path": "mix.json",
+    "bytes": 7169,
+    "sha256": "c7499d10d6377613ffcd0c8952359d115dae5414a6e1e6e03bfa00a59eb6d831",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/mix.py",
+    "root": "tractor-factor/promo",
+    "original_path": "mix.py",
+    "bytes": 10194,
+    "sha256": "1923d9cd427902eedb9cc51c51de3a15d7110a45179f7ed44bb088b0a2ef8668",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/print.sh",
+    "root": "tractor-factor/promo",
+    "original_path": "print.sh",
+    "bytes": 942,
+    "sha256": "ba48125f62c4af03a0d2e008f41df23066e4ce6b6316798cc0b1202a1543e3ad",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/projection.lua",
+    "root": "tractor-factor/promo",
+    "original_path": "projection.lua",
+    "bytes": 1078,
+    "sha256": "2a7ffa8aa3b26d8cd79eb5c8dc60e547d19d763d72f97dea71d68443bc918d14",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/projection.sh",
+    "root": "tractor-factor/promo",
+    "original_path": "projection.sh",
+    "bytes": 575,
+    "sha256": "3b063a964ad24c6771b8d294e93ead1050fd7be63a9bb438820ac8f7b666d9a3",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/render.py",
+    "root": "tractor-factor/promo",
+    "original_path": "render.py",
+    "bytes": 6418,
+    "sha256": "dcb29f4e9b1d6bdeaeae1ad5ec051215064d96e506720c0a996b9ed21dfc635c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/requirements.txt",
+    "root": "tractor-factor/promo",
+    "original_path": "requirements.txt",
+    "bytes": 75,
+    "sha256": "dfa36ba927c8d3fc2a31ba7c7c0608125e9681bc6e9a4678fe2beec68534a7bb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/audit.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/audit.py",
+    "bytes": 8519,
+    "sha256": "71a07b8d90dbfa94d520c0dfe9f06d25cf99e5fb57272488bf20d6e77cd7e637",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/boards.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/boards.py",
+    "bytes": 1590,
+    "sha256": "e01fea7f695112cab24f03acaf12fb89a967e281bc7fa735288658f98e2086e1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/edit-list.json",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/edit-list.json",
+    "bytes": 14536,
+    "sha256": "9b3a34d305318b9cdf50437e4296dea7afd334857f8fb26a6a61afd2c054fc2a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/edit.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/edit.py",
+    "bytes": 27670,
+    "sha256": "977fdeabfb889afcd28c638ec35ee80ac04cf9a41a67df0db1c80a711305b394",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/mix.json",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/mix.json",
+    "bytes": 7039,
+    "sha256": "71a17001deba44ea017c24095ed2f851d8f459cd6cb33122edf8cf76be902b06",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/mix.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/mix.py",
+    "bytes": 8407,
+    "sha256": "cf35eafee67e06460d8add98300576cecf62ee327f9bd8838d10cf29cdd5c600",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/render.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/render.py",
+    "bytes": 2995,
+    "sha256": "b995ab0c14ad09226f1dc609e0b0d3d0a80a7897831c1df29c0d76798623d42b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/slate.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/slate.py",
+    "bytes": 11618,
+    "sha256": "e55f313243331a9b98e3b866cae503ce4d7babd6257866f6ab177c0ef1b69376",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/survey.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/survey.py",
+    "bytes": 3151,
+    "sha256": "1993d949c29a5a83b14f727a48b81bcb380fe319cc1c7b6fef174bcd1ae9002f",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/revisions/first/workshop.py",
+    "root": "tractor-factor/promo",
+    "original_path": "revisions/first/workshop.py",
+    "bytes": 9136,
+    "sha256": "9fbacffa68b021932c6f62f3686aca70e29730a61c4f32c47826891a5704872f",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/score.sh",
+    "root": "tractor-factor/promo",
+    "original_path": "score.sh",
+    "bytes": 508,
+    "sha256": "8b0990d6baef4e7db2d809c7e70d67eebdb4281d227415f247486f313bd7a915",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/slate.py",
+    "root": "tractor-factor/promo",
+    "original_path": "slate.py",
+    "bytes": 16383,
+    "sha256": "bf77bde3f14919378de92a9e3235ebaa410ed3f44f8933009c3b346c0672100b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/support.sha256",
+    "root": "tractor-factor/promo",
+    "original_path": "support.sha256",
+    "bytes": 679,
+    "sha256": "284ea6b731e4ab1db33dfd2bdb6e300fca5bd83aa322cc32d49ed8bf585ca84f",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/survey.py",
+    "root": "tractor-factor/promo",
+    "original_path": "survey.py",
+    "bytes": 3770,
+    "sha256": "0a1c2bc95578587131f2fd84dc6728728b1312b16f837d5d96574039d4cd8771",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/verified.json",
+    "root": "tractor-factor/promo",
+    "original_path": "verified.json",
+    "bytes": 6005,
+    "sha256": "0cb3a7949862ce3f2a36291e71ff7d40f8b041a13d3b1fd64b050b9b756b14e6",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/promo/workshop.py",
+    "root": "tractor-factor/promo",
+    "original_path": "workshop.py",
+    "bytes": 10968,
+    "sha256": "a80beed579f66100220f418f0c228abc7c1bdcf76ea8aa8b4f832aefe5b18155",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/README.md",
+    "root": "tractor-factor/promo",
+    "original_path": "(archive index)",
+    "bytes": 2491,
+    "sha256": "ee5334664b41808c093b5ea2fe6805526480c82e19ffe7d2730e094aad421a9e",
+    "snapshot": "written"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/Letterpress.java",
+    "root": "tractor-factor/signpost",
+    "original_path": "Letterpress.java",
+    "bytes": 5398,
+    "sha256": "cd0f9adf7379cc4d4c8d12db71b7415fc357a6f5b874316b4438ebdc24c2efd4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/README.md",
+    "root": "tractor-factor/signpost",
+    "original_path": "README.md",
+    "bytes": 12650,
+    "sha256": "6bb5ea36692c07f86fcd0409eec486299cae174fa432dd8c3e17d09390942745",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/SafetyFilm.java",
+    "root": "tractor-factor/signpost",
+    "original_path": "SafetyFilm.java",
+    "bytes": 10981,
+    "sha256": "1ba54f4c6eb860a7e8972a9b5712de5739f3838b2c9e16f6b22f5c853c74082e",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/audit.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "audit.py",
+    "bytes": 11914,
+    "sha256": "168d811f705d293f62da4c8789eab733bc0ae9a0c1e8d3e0baaa26b04cb67638",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/boards.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "boards.py",
+    "bytes": 1928,
+    "sha256": "7e7e931cfcab0ead08852b627034dd7ed65874700378cfcc566edca9f08a42fb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/capture.sh",
+    "root": "tractor-factor/signpost",
+    "original_path": "capture.sh",
+    "bytes": 1518,
+    "sha256": "da4781edaa1b50644397ef4d377b4e4f1b3722b06dd2b14f31e8ae87437bece2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/chapters.ffmeta",
+    "root": "tractor-factor/signpost",
+    "original_path": "chapters.ffmeta",
+    "bytes": 796,
+    "sha256": "aa35f285aa64b638d9e9451493d5f69e0e72b1c9be84d1d8c28e36a18d0f68c4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/edit-list.json",
+    "root": "tractor-factor/signpost",
+    "original_path": "edit-list.json",
+    "bytes": 18055,
+    "sha256": "1df179fbf3aee643a37c861f11224668dafa2985e4f6b2fefb3892345a5adace",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/edit.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "edit.py",
+    "bytes": 35780,
+    "sha256": "9d5088480dbaa1603ae9c2615f96b7b45e6159d61d48bd81e753cc980df94764",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/effects.en.srt",
+    "root": "tractor-factor/signpost",
+    "original_path": "effects.en.srt",
+    "bytes": 1320,
+    "sha256": "de440e20d870eb4e7c49672e5afadc64621215b36a4b73e2d524063958872a3a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/bare.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/bare.txt",
+    "bytes": 49,
+    "sha256": "c836b3588da6f9a03e937b5b2aeec75b0d7387e3d3cc72251e1d03e841a7cd51",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/bounce.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/bounce.txt",
+    "bytes": 457,
+    "sha256": "ca12c4ecb2cab330f9dbd8f57fd3d4a5fab1d86b4c93e72b7a3cfeab7ddb27b8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/chalet.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/chalet.txt",
+    "bytes": 34,
+    "sha256": "dfc62900a2fb3ed52a52ecd2af7c74e65b1ac93823c63e35ca74d8249cab39ef",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/coastcd.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/coastcd.txt",
+    "bytes": 42,
+    "sha256": "6413849fef40d0e160e30ae49c44e74a54f9d991fb06357e187fd1473279143b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/croft.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/croft.txt",
+    "bytes": 114,
+    "sha256": "a3430564abff27635ff966802b8c8d3f2d9463e85ca1c89b40c06023742dd3d1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/dance.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/dance.txt",
+    "bytes": 36,
+    "sha256": "9d7187b8373560fed934b3e9613e321a414953db6a80e0604e8f73214f40e0a8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/double.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/double.txt",
+    "bytes": 44,
+    "sha256": "6a90b2bf3ea10494d37894593b496c97b30210729a212942760c140edeba2e2a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/factory.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/factory.txt",
+    "bytes": 42,
+    "sha256": "574066e41337d70e44d92dd62cac3ac6e7e7598809129720e0664674856bd05b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/harvest.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/harvest.txt",
+    "bytes": 408,
+    "sha256": "1e2349455f5785ed5672e7e627ba779c6933cceb5ce9009b062ecc0abc259c8a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/island.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/island.txt",
+    "bytes": 41,
+    "sha256": "905be0ef0b46baedec853c8f661d037bc5ca595bc3f50d62aff21ebc1d91e2c8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/orchard.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/orchard.txt",
+    "bytes": 39,
+    "sha256": "ccc3ca8c265a69d5841efa7c8da325229b15508edf6fd6224bd9b1c7dcd58827",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/palm.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/palm.txt",
+    "bytes": 43,
+    "sha256": "cf221ac5419d8c8ad5529a69910b681ec910aaa7a4218c849e6d2aaf1df6724a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/parking.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/parking.txt",
+    "bytes": 444,
+    "sha256": "cfbc5596d4bde2fb2e57dddf5310e679adc166b196424c17b940e8bee78837db",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/plane.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/plane.txt",
+    "bytes": 36,
+    "sha256": "00b95af1502cae62cd6643a3291379e91f1693bb76cd1e1a041c0f4f2ad7e762",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/spring.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/spring.txt",
+    "bytes": 112,
+    "sha256": "851c3d4650bf856528d46950eb1cb6a8040b23a802f70decf01ee874d222fb4d",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/stars.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/stars.txt",
+    "bytes": 45,
+    "sha256": "a4d1d883bd830d21fa2d273c2019d3e67ab9cf7ce4780c68a483ef835caf4f39",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inputs/vacuum.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "inputs/vacuum.txt",
+    "bytes": 41,
+    "sha256": "8de67205d11ed1bf01c81e9723fe4276fbcdb92277a1ce56b29c89f649882cd1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/inventory.json",
+    "root": "tractor-factor/signpost",
+    "original_path": "inventory.json",
+    "bytes": 16744,
+    "sha256": "2ad52edbe2844a14a8388c37ff028d62bc60aa0abf17d5e2db71e6067329b5b0",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/masters/SHA256SUMS",
+    "root": "tractor-factor/signpost",
+    "original_path": "masters/SHA256SUMS",
+    "bytes": 360,
+    "sha256": "f1c2dd8867b1378cec365ab2dc981bab03dbe0faa2e6d57a8a3cb33ee613fbf2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/mix.json",
+    "root": "tractor-factor/signpost",
+    "original_path": "mix.json",
+    "bytes": 7169,
+    "sha256": "670027890b4160639ad091e472e594eefb00a7389772ffc6d830d170437a4656",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/mix.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "mix.py",
+    "bytes": 10251,
+    "sha256": "31dbb366e5d48451be1ef1f57c2ea7e94ab9f0dda9febe9889884ec056a211b8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/print.sh",
+    "root": "tractor-factor/signpost",
+    "original_path": "print.sh",
+    "bytes": 942,
+    "sha256": "ba48125f62c4af03a0d2e008f41df23066e4ce6b6316798cc0b1202a1543e3ad",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/projection.lua",
+    "root": "tractor-factor/signpost",
+    "original_path": "projection.lua",
+    "bytes": 1078,
+    "sha256": "2a7ffa8aa3b26d8cd79eb5c8dc60e547d19d763d72f97dea71d68443bc918d14",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/projection.sh",
+    "root": "tractor-factor/signpost",
+    "original_path": "projection.sh",
+    "bytes": 575,
+    "sha256": "3b063a964ad24c6771b8d294e93ead1050fd7be63a9bb438820ac8f7b666d9a3",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/render.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "render.py",
+    "bytes": 6418,
+    "sha256": "dcb29f4e9b1d6bdeaeae1ad5ec051215064d96e506720c0a996b9ed21dfc635c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/requirements.txt",
+    "root": "tractor-factor/signpost",
+    "original_path": "requirements.txt",
+    "bytes": 75,
+    "sha256": "dfa36ba927c8d3fc2a31ba7c7c0608125e9681bc6e9a4678fe2beec68534a7bb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/score.sh",
+    "root": "tractor-factor/signpost",
+    "original_path": "score.sh",
+    "bytes": 508,
+    "sha256": "8b0990d6baef4e7db2d809c7e70d67eebdb4281d227415f247486f313bd7a915",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/signposts.json",
+    "root": "tractor-factor/signpost",
+    "original_path": "signposts.json",
+    "bytes": 1062,
+    "sha256": "8b91f9565417d6f16c315f7b9d022ef6800b9cb5d09f57741f2b9d5dc935c6fd",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/signposts.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "signposts.py",
+    "bytes": 3113,
+    "sha256": "034fd4b1dc4ec6cd5db9d588a0f3edce7a985dec80c1859f81dcc2c30aa2532b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/slate.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "slate.py",
+    "bytes": 15763,
+    "sha256": "f54ba5367682b8924e8d1d98df4f82e02b5c497a53086d25ca2b03dbe4ab81a2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/support.sha256",
+    "root": "tractor-factor/signpost",
+    "original_path": "support.sha256",
+    "bytes": 679,
+    "sha256": "a0652d5ff669d48a2cf1f7e33580ba3f5c74501054243e7675a53c4f3e128fc4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/survey.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "survey.py",
+    "bytes": 3770,
+    "sha256": "0a1c2bc95578587131f2fd84dc6728728b1312b16f837d5d96574039d4cd8771",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/verified.json",
+    "root": "tractor-factor/signpost",
+    "original_path": "verified.json",
+    "bytes": 6269,
+    "sha256": "6f28a902b24e2faecfe26436ebd7ea511163374edb72856c997fb5e310719955",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/signpost/workshop.py",
+    "root": "tractor-factor/signpost",
+    "original_path": "workshop.py",
+    "bytes": 10968,
+    "sha256": "a80beed579f66100220f418f0c228abc7c1bdcf76ea8aa8b4f832aefe5b18155",
+    "snapshot": "byte-copy"
   }
 ]

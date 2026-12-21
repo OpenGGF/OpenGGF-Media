@@ -1,0 +1,298 @@
+{
+  "master": {
+    "file": "Tractor-Factor-Roadworthy.mp4",
+    "bytes": 134462084,
+    "sha256": "cafe4a63e1cc8aab22b67d8919cc57ac427b8c22837ea6b7694e74264a684f6a",
+    "frames": 4392,
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "seconds": 73.2,
+    "chapter_count": 10,
+    "chapter_keyframes": [
+      0,
+      517,
+      905,
+      1293,
+      1682,
+      1940,
+      2199,
+      2975,
+      3492,
+      3867
+    ],
+    "captions": {
+      "cues": 24,
+      "round_trip": true,
+      "disposition": {
+        "default": 0,
+        "forced": 0
+      },
+      "tags": {
+        "language": "eng"
+      }
+    },
+    "max_pts_error_s": 3.33e-07,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "60/1",
+      "duration": "73.200000",
+      "nb_frames": "4392",
+      "nb_read_packets": "4392"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "73.200000",
+      "nb_frames": "3433",
+      "nb_read_packets": "3433"
+    }
+  },
+  "projection": {
+    "full_decode": "ffmpeg -v error -xerror succeeded",
+    "method": "mpv 1x no-device automatic playback",
+    "reason": "eof",
+    "elapsed_seconds": 73.147,
+    "last_pts": 73.1667,
+    "observations": 4391,
+    "estimated_last_frame": 4390,
+    "dropped": 0,
+    "decoder_dropped": 0,
+    "max_reported_avsync_seconds": 0.0097
+  },
+  "mix": {
+    "method": "Encoded AAC decoded and measured with FFmpeg ebur128. No listening pass.",
+    "lufs": -15.6,
+    "range_lu": 4.1,
+    "dbtp": -2.3,
+    "stereo_rms_dbfs": [
+      -19.7,
+      -19.51
+    ],
+    "pcm_frames": 3513600,
+    "chapters_and_inserts": [
+      {
+        "shot": "thisWayUp",
+        "lufs": -14.2,
+        "range_lu": 1.3,
+        "dbtp": -2.9
+      },
+      {
+        "shot": "brand",
+        "lufs": -17.9,
+        "range_lu": 2.0,
+        "dbtp": -4.4
+      },
+      {
+        "shot": "service",
+        "lufs": -14.8,
+        "range_lu": 1.3,
+        "dbtp": -3.2
+      },
+      {
+        "shot": "horn",
+        "lufs": -15.6,
+        "range_lu": 1.6,
+        "dbtp": -3.5
+      },
+      {
+        "shot": "catalogue",
+        "lufs": -16.1,
+        "range_lu": 0.9,
+        "dbtp": -2.3
+      },
+      {
+        "shot": "circles",
+        "lufs": -15.4,
+        "range_lu": 0.6,
+        "dbtp": -3.5
+      },
+      {
+        "shot": "quartet",
+        "lufs": -16.0,
+        "range_lu": 1.1,
+        "dbtp": -4.0
+      },
+      {
+        "shot": "snow",
+        "lufs": -13.9,
+        "range_lu": 1.1,
+        "dbtp": -3.8
+      },
+      {
+        "shot": "flight",
+        "lufs": -15.4,
+        "range_lu": 1.5,
+        "dbtp": -3.7
+      },
+      {
+        "shot": "orbit",
+        "lufs": -16.8,
+        "range_lu": 3.2,
+        "dbtp": -4.3
+      },
+      {
+        "shot": "finish",
+        "lufs": -15.5,
+        "range_lu": 1.2,
+        "dbtp": -2.7
+      },
+      {
+        "shot": "inspect",
+        "lufs": -14.7,
+        "range_lu": 20.0,
+        "dbtp": -2.6
+      },
+      {
+        "shot": "retest",
+        "lufs": -15.6,
+        "range_lu": 20.3,
+        "dbtp": -2.6
+      },
+      {
+        "shot": "credits",
+        "lufs": -17.7,
+        "range_lu": 1.2,
+        "dbtp": -5.3
+      },
+      {
+        "shot": "duck",
+        "lufs": -16.1,
+        "range_lu": 0.0,
+        "dbtp": -5.1
+      }
+    ],
+    "anchors": [
+      {
+        "shot": "thisWayUp",
+        "cue": "circle",
+        "frame": 163,
+        "source_offset": 0,
+        "source_match": 0.992,
+        "sample_offset": 0,
+        "correlation": 0.9162
+      },
+      {
+        "shot": "service",
+        "cue": "ratchet",
+        "frame": 739,
+        "source_offset": 0,
+        "source_match": 0.6457,
+        "sample_offset": 0,
+        "correlation": 0.9065
+      },
+      {
+        "shot": "service",
+        "cue": "level",
+        "frame": 748,
+        "source_offset": 0,
+        "source_match": 0.9696,
+        "sample_offset": 0,
+        "correlation": 0.8856
+      },
+      {
+        "shot": "horn",
+        "cue": "quack",
+        "frame": 1177,
+        "source_offset": 0,
+        "source_match": 0.9957,
+        "sample_offset": 0,
+        "correlation": 0.9538
+      },
+      {
+        "shot": "circles",
+        "cue": "circle",
+        "frame": 1828,
+        "source_offset": 1,
+        "source_match": 0.6528,
+        "sample_offset": 0,
+        "correlation": 0.8947
+      },
+      {
+        "shot": "inspect",
+        "cue": "thud",
+        "frame": 3546,
+        "source_offset": 0,
+        "source_match": 0.9222,
+        "sample_offset": 0,
+        "correlation": 0.9998
+      },
+      {
+        "shot": "inspect",
+        "cue": "honk",
+        "frame": 3570,
+        "source_offset": 0,
+        "source_match": 1.0,
+        "sample_offset": 0,
+        "correlation": 1.0
+      },
+      {
+        "shot": "inspect",
+        "cue": "honk",
+        "frame": 3595,
+        "source_offset": 0,
+        "source_match": 1.0,
+        "sample_offset": 0,
+        "correlation": 1.0
+      },
+      {
+        "shot": "duck",
+        "cue": "quack",
+        "frame": 4331,
+        "source_offset": 0,
+        "source_match": 1.0,
+        "sample_offset": 0,
+        "correlation": 1.0
+      }
+    ]
+  },
+  "motion": {
+    "compared": 4392,
+    "review_size": [
+      320,
+      180
+    ],
+    "metric": "RGB mean absolute error in 8-bit code values",
+    "mean": 0.922,
+    "maximum": 2.028,
+    "worst_frame": 2122,
+    "detected_motion_losses": [],
+    "review_holds": [
+      [
+        1035,
+        1068
+      ],
+      [
+        1083,
+        1137
+      ],
+      [
+        3303,
+        3309
+      ],
+      [
+        4317,
+        4331
+      ],
+      [
+        4350,
+        4371
+      ],
+      [
+        4379,
+        4392
+      ]
+    ]
+  }
+}
