@@ -425,5 +425,10 @@
     "id": "tractor-factor/promo",
     "original": "~/Videos/OGGF/tractor-factor-promo",
     "archive": "projects/tractor-factor/sources/promo"
+  },
+  {
+    "id": "tractor-factor/signpost",
+    "original": "~/Videos/OGGF/tractor-factor-signpost",
+    "archive": "projects/tractor-factor/sources/signpost"
   }
 ]

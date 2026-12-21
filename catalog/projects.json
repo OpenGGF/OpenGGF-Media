@@ -247,8 +247,8 @@
   {
     "id": "tractor-factor",
     "title": "Tractor Factor · Roadworthy?",
-    "notes": "Farm safety film, 73.2 s, engine 6884299450. Includes first workprint sources and 28 controller recipes. Audio measured only.",
-    "source_files": 64,
-    "catalog_entries": 150
+    "notes": "Farm safety film, 73.2 s. Signpost cut at ff0f508f7a with 17 controller recipes and four finish checks. Original cut at 6884299450 with 28 recipes and first workprint. Audio measured only.",
+    "source_files": 108,
+    "catalog_entries": 254
   }
 ]

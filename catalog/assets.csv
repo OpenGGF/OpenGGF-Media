@@ -16502,3 +16502,107 @@ tractor-factor,tractor-factor/promo,support/fonts/FiraSansCompressed-Heavy.ttf,e
 tractor-factor,tractor-factor/promo,support/fonts/FiraSansCompressed-HeavyItalic.ttf,editorial font,559652,1
 tractor-factor,tractor-factor/promo,support/projects/brand/kit/openggf-wordmark-2400.png,OpenGGF still wordmark,103146,1
 tractor-factor,tractor-factor/promo,support/projects/brand/kit/openggf-flourish-in-idle-out-alpha.webm,OpenGGF animated wordmark,654922,1
+tractor-factor,tractor-factor/signpost,takes/bare/film.mkv,"controller capture, FFV1, selected",315588427,1
+tractor-factor,tractor-factor/signpost,takes/bare/sfx.wav,"live engine audio, 48 kHz stereo PCM",11817678,1
+tractor-factor,tractor-factor/signpost,takes/bare/state.csv,measured gameplay and mod screen CSV from controller input,497252,1
+tractor-factor,tractor-factor/signpost,takes/bare/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/bounce/film.mkv,"controller capture, FFV1, Angel Island comparison after the jump",642034519,1
+tractor-factor,tractor-factor/signpost,takes/bounce/sfx.wav,"live engine audio, 48 kHz stereo PCM",22016078,1
+tractor-factor,tractor-factor/signpost,takes/bounce/state.csv,measured gameplay and mod screen CSV from controller input,927641,1
+tractor-factor,tractor-factor/signpost,takes/bounce/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/chalet/film.mkv,"controller capture, FFV1, selected",63100783,1
+tractor-factor,tractor-factor/signpost,takes/chalet/sfx.wav,"live engine audio, 48 kHz stereo PCM",3699278,1
+tractor-factor,tractor-factor/signpost,takes/chalet/state.csv,measured gameplay and mod screen CSV from controller input,149455,1
+tractor-factor,tractor-factor/signpost,takes/chalet/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/coastcd/film.mkv,"controller capture, FFV1, Palmtree Panic comparison",260898353,1
+tractor-factor,tractor-factor/signpost,takes/coastcd/sfx.wav,"live engine audio, 48 kHz stereo PCM",13878478,1
+tractor-factor,tractor-factor/signpost,takes/coastcd/state.csv,measured gameplay and mod screen CSV from controller input,582382,1
+tractor-factor,tractor-factor/signpost,takes/coastcd/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/croft/film.mkv,"controller capture, FFV1, selected",301742113,1
+tractor-factor,tractor-factor/signpost,takes/croft/sfx.wav,"live engine audio, 48 kHz stereo PCM",12480078,1
+tractor-factor,tractor-factor/signpost,takes/croft/state.csv,measured gameplay and mod screen CSV from controller input,514118,1
+tractor-factor,tractor-factor/signpost,takes/croft/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/dance/film.mkv,"controller capture, FFV1, selected for audio only",45370492,1
+tractor-factor,tractor-factor/signpost,takes/dance/sfx.wav,"live engine audio, 48 kHz stereo PCM",3472078,1
+tractor-factor,tractor-factor/signpost,takes/dance/state.csv,measured gameplay and mod screen CSV from controller input,132976,1
+tractor-factor,tractor-factor/signpost,takes/dance/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/double/film.mkv,"controller capture, FFV1, selected",406695159,1
+tractor-factor,tractor-factor/signpost,takes/double/sfx.wav,"live engine audio, 48 kHz stereo PCM",15478478,1
+tractor-factor,tractor-factor/signpost,takes/double/state.csv,measured gameplay and mod screen CSV from controller input,651044,1
+tractor-factor,tractor-factor/signpost,takes/double/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/factory/film.mkv,"controller capture, FFV1, selected",88218426,1
+tractor-factor,tractor-factor/signpost,takes/factory/sfx.wav,"live engine audio, 48 kHz stereo PCM",3900878,1
+tractor-factor,tractor-factor/signpost,takes/factory/state.csv,measured gameplay and mod screen CSV from controller input,161856,1
+tractor-factor,tractor-factor/signpost,takes/factory/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/harvest/film.mkv,"controller capture, FFV1, obstructed Angel Island sign, rejected",634571976,1
+tractor-factor,tractor-factor/signpost,takes/harvest/sfx.wav,"live engine audio, 48 kHz stereo PCM",21856078,1
+tractor-factor,tractor-factor/signpost,takes/harvest/state.csv,measured gameplay and mod screen CSV from controller input,921578,1
+tractor-factor,tractor-factor/signpost,takes/harvest/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/island/film.mkv,"controller capture, FFV1, selected",211909453,1
+tractor-factor,tractor-factor/signpost,takes/island/sfx.wav,"live engine audio, 48 kHz stereo PCM",6438478,1
+tractor-factor,tractor-factor/signpost,takes/island/state.csv,measured gameplay and mod screen CSV from controller input,263626,1
+tractor-factor,tractor-factor/signpost,takes/island/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/orchard/film.mkv,"controller capture, FFV1, selected",42036346,1
+tractor-factor,tractor-factor/signpost,takes/orchard/sfx.wav,"live engine audio, 48 kHz stereo PCM",2528078,1
+tractor-factor,tractor-factor/signpost,takes/orchard/state.csv,measured gameplay and mod screen CSV from controller input,97144,1
+tractor-factor,tractor-factor/signpost,takes/orchard/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/palm/film.mkv,"controller capture, FFV1, selected",226976942,1
+tractor-factor,tractor-factor/signpost,takes/palm/sfx.wav,"live engine audio, 48 kHz stereo PCM",10614478,1
+tractor-factor,tractor-factor/signpost,takes/palm/state.csv,measured gameplay and mod screen CSV from controller input,449892,1
+tractor-factor,tractor-factor/signpost,takes/palm/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/parking/film.mkv,"controller capture, FFV1, monitor still visible, rejected",635005672,1
+tractor-factor,tractor-factor/signpost,takes/parking/sfx.wav,"live engine audio, 48 kHz stereo PCM",21856078,1
+tractor-factor,tractor-factor/signpost,takes/parking/state.csv,measured gameplay and mod screen CSV from controller input,922061,1
+tractor-factor,tractor-factor/signpost,takes/parking/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/plane/film.mkv,"controller capture, FFV1, selected",28970016,1
+tractor-factor,tractor-factor/signpost,takes/plane/sfx.wav,"live engine audio, 48 kHz stereo PCM",3705678,1
+tractor-factor,tractor-factor/signpost,takes/plane/state.csv,measured gameplay and mod screen CSV from controller input,138162,1
+tractor-factor,tractor-factor/signpost,takes/plane/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/spring/film.mkv,"controller capture, FFV1, selected",300166440,1
+tractor-factor,tractor-factor/signpost,takes/spring/sfx.wav,"live engine audio, 48 kHz stereo PCM",12172878,1
+tractor-factor,tractor-factor/signpost,takes/spring/state.csv,measured gameplay and mod screen CSV from controller input,501042,1
+tractor-factor,tractor-factor/signpost,takes/spring/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/stars/film.mkv,"controller capture, FFV1, selected",94086325,1
+tractor-factor,tractor-factor/signpost,takes/stars/sfx.wav,"live engine audio, 48 kHz stereo PCM",3798478,1
+tractor-factor,tractor-factor/signpost,takes/stars/state.csv,measured gameplay and mod screen CSV from controller input,157524,1
+tractor-factor,tractor-factor/signpost,takes/stars/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,takes/vacuum/film.mkv,"controller capture, FFV1, selected",73649496,1
+tractor-factor,tractor-factor/signpost,takes/vacuum/sfx.wav,"live engine audio, 48 kHz stereo PCM",6800078,1
+tractor-factor,tractor-factor/signpost,takes/vacuum/state.csv,measured gameplay and mod screen CSV from controller input,288784,1
+tractor-factor,tractor-factor/signpost,takes/vacuum/sample-rate.txt,captured audio sample rate,6,1
+tractor-factor,tractor-factor/signpost,art/brand/*.png,animated OpenGGF wordmark with alpha,31111429,454
+tractor-factor,tractor-factor/signpost,art/turntable/*.png,mod preview frames for seven stages of assembly,932587,672
+tractor-factor,tractor-factor/signpost,art/builds/*.png,all six-slot preview combinations,103788,64
+tractor-factor,tractor-factor/signpost,art/alphabet.txt,decoded Sonic 2 title glyphs,7304,1
+tractor-factor,tractor-factor/signpost,art/*.png,"mod title, parts, wheels and scenery",11276,26
+tractor-factor,tractor-factor/signpost,art/cues/circle.raw,"mod sound cue, signed 16-bit PCM",16000,1
+tractor-factor,tractor-factor/signpost,art/cues/cursor.raw,"mod sound cue, signed 16-bit PCM",3200,1
+tractor-factor,tractor-factor/signpost,art/cues/honk.raw,"mod sound cue, signed 16-bit PCM",19200,1
+tractor-factor,tractor-factor/signpost,art/cues/ignition.raw,"mod sound cue, signed 16-bit PCM",24000,1
+tractor-factor,tractor-factor/signpost,art/cues/level.raw,"mod sound cue, signed 16-bit PCM",24000,1
+tractor-factor,tractor-factor/signpost,art/cues/moo.raw,"mod sound cue, signed 16-bit PCM",24000,1
+tractor-factor,tractor-factor/signpost,art/cues/oink.raw,"mod sound cue, signed 16-bit PCM",8800,1
+tractor-factor,tractor-factor/signpost,art/cues/quack.raw,"mod sound cue, signed 16-bit PCM",12000,1
+tractor-factor,tractor-factor/signpost,art/cues/ratchet.raw,"mod sound cue, signed 16-bit PCM",8000,1
+tractor-factor,tractor-factor/signpost,art/cues/star.raw,"mod sound cue, signed 16-bit PCM",7200,1
+tractor-factor,tractor-factor/signpost,art/cues/thud.raw,"mod sound cue, signed 16-bit PCM",13600,1
+tractor-factor,tractor-factor/signpost,audio/s2-music-94-paced.wav,Sonic 2 engine music render,18240044,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-ab-paced.wav,Sonic 2 engine effect render,92844,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-ba-paced.wav,Sonic 2 engine effect render,28844,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-bc-paced.wav,Sonic 2 engine effect render,278444,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-bd-paced.wav,Sonic 2 engine effect render,137644,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-c3-paced.wav,Sonic 2 engine effect render,204844,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-c5-paced.wav,Sonic 2 engine effect render,332844,1
+tractor-factor,tractor-factor/signpost,audio/s2-sfx-e4-paced.wav,Sonic 2 engine effect render,9644,1
+tractor-factor,tractor-factor/signpost,proof/*.png,"four-game finish comparison, sign and edit review sheets",4548466,4
+tractor-factor,tractor-factor/signpost,proof/motion.npz,decoded and reference frame comparison,59898,1
+tractor-factor,tractor-factor/signpost,masters/Tractor-Factor-Roadworthy.mp4,"local master, 1080p60, 73.2 seconds, AAC and selectable captions",134339009,1
+tractor-factor,tractor-factor/signpost,masters/Tractor-Factor-Roadworthy.png,"title still, frame 336",98268,1
+tractor-factor,tractor-factor/signpost,masters/Tractor-Factor-Signpost.png,"winning tractor, film frame 3296",16343,1
+tractor-factor,tractor-factor/signpost,masters/mix.wav,final 48 kHz PCM mix,28108844,1
+tractor-factor,tractor-factor/signpost,support/OpenGGF-universal-all-mods.jar,"OpenGGF JVM with bundled mods, ff0f508f7a",106678975,1
+tractor-factor,tractor-factor/signpost,support/fonts/FiraSans-Bold.ttf,editorial font,521312,1
+tractor-factor,tractor-factor/signpost,support/fonts/FiraSansCompressed-Heavy.ttf,editorial font,550312,1
+tractor-factor,tractor-factor/signpost,support/fonts/FiraSansCompressed-HeavyItalic.ttf,editorial font,559652,1
+tractor-factor,tractor-factor/signpost,support/projects/brand/kit/openggf-wordmark-2400.png,OpenGGF still wordmark,103146,1
+tractor-factor,tractor-factor/signpost,support/projects/brand/kit/openggf-flourish-in-idle-out-alpha.webm,OpenGGF animated wordmark,654922,1
