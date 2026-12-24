@@ -430,5 +430,10 @@
     "id": "tractor-factor/signpost",
     "original": "~/Videos/OGGF/tractor-factor-signpost",
     "archive": "projects/tractor-factor/sources/signpost"
+  },
+  {
+    "id": "tractor-factor/advent",
+    "original": "~/Videos/OGGF/Promos/Tractor-Factor-20261224",
+    "archive": "projects/tractor-factor/sources/advent"
   }
 ]

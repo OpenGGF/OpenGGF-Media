@@ -1,0 +1,413 @@
+{
+  "hz": 48000,
+  "samples_per_channel": 2871200,
+  "pre_encode": {
+    "lufs": -15.0,
+    "range_lu": 3.0,
+    "dbtp": -2.5,
+    "gain_db": 8.1,
+    "maximum_reduction_db": 1.15
+  },
+  "music": {
+    "original": "signpost/audio/s2-music-94-paced.wav",
+    "first_sample": 0,
+    "end_sample": 2871200
+  },
+  "music_rides": [
+    {
+      "start": 23,
+      "end": 420,
+      "shoulder_ms": 285,
+      "trim_db": 2.5,
+      "why": "Quiet opening phrase"
+    },
+    {
+      "start": 17,
+      "end": 170,
+      "shoulder_ms": 225,
+      "trim_db": 1.85,
+      "why": "Match the opening card to the drive"
+    },
+    {
+      "start": 631,
+      "end": 693,
+      "shoulder_ms": 82,
+      "trim_db": -1.9,
+      "why": "Spanner"
+    },
+    {
+      "start": 1040,
+      "end": 1058,
+      "shoulder_ms": 64,
+      "trim_db": -19,
+      "why": "Emergency duck"
+    },
+    {
+      "start": 1505,
+      "end": 1531,
+      "shoulder_ms": 93,
+      "trim_db": -2.4,
+      "why": "Dropped rings"
+    },
+    {
+      "start": 1556,
+      "end": 1610,
+      "shoulder_ms": 90,
+      "trim_db": -3.8,
+      "why": "Jet and two rows"
+    },
+    {
+      "start": 2619,
+      "end": 2941,
+      "shoulder_ms": 344,
+      "trim_db": 2.2,
+      "why": "Signpost"
+    },
+    {
+      "start": 2973,
+      "end": 3152,
+      "shoulder_ms": 93,
+      "trim_db": -48,
+      "why": "The inspector gets the last word"
+    },
+    {
+      "start": 3533,
+      "end": 3548,
+      "shoulder_ms": 82,
+      "trim_db": -9,
+      "why": "One remaining passenger"
+    }
+  ],
+  "native": [
+    {
+      "key": "loop",
+      "take": "bare",
+      "start": 194,
+      "source": 2124,
+      "frames": 259,
+      "peak_db": -16.19
+    },
+    {
+      "key": "service",
+      "take": "palm",
+      "start": 453,
+      "source": 438,
+      "frames": 323,
+      "peak_db": -16.4
+    },
+    {
+      "key": "horn",
+      "take": "quack",
+      "start": 776,
+      "source": 1681,
+      "frames": 323,
+      "peak_db": -16.28
+    },
+    {
+      "key": "spikes",
+      "take": "unarmed",
+      "start": 1390,
+      "source": 674,
+      "frames": 324,
+      "peak_db": -16.17
+    },
+    {
+      "key": "spikes",
+      "take": "power",
+      "start": 1390,
+      "source": 612,
+      "frames": 324,
+      "peak_db": -14.36
+    },
+    {
+      "key": "tour",
+      "take": "spring",
+      "start": 1714,
+      "source": 1626,
+      "frames": 259,
+      "peak_db": -13.86
+    },
+    {
+      "key": "snow",
+      "take": "chalet",
+      "start": 1973,
+      "source": 409,
+      "frames": 194,
+      "peak_db": -16.95
+    },
+    {
+      "key": "wing",
+      "take": "plane",
+      "start": 2167,
+      "source": 430,
+      "frames": 194,
+      "peak_db": -18.54
+    },
+    {
+      "key": "space",
+      "take": "vacuum",
+      "start": 2361,
+      "source": 844,
+      "frames": 226,
+      "peak_db": -18.64
+    },
+    {
+      "key": "finish",
+      "take": "spring",
+      "start": 2587,
+      "source": 2362,
+      "frames": 388,
+      "peak_db": -15.48
+    },
+    {
+      "key": "inspect",
+      "take": "spring",
+      "start": 2975,
+      "source": 3146,
+      "frames": 183,
+      "peak_db": -10.27
+    },
+    {
+      "key": "retest",
+      "take": "spring",
+      "start": 3158,
+      "source": 3573,
+      "frames": 157,
+      "peak_db": -21.99
+    }
+  ],
+  "editorial": [
+    {
+      "cue": "ignition",
+      "frame": 0,
+      "reason": "Shed preview starts",
+      "level_dbfs": -28.6,
+      "samples": 24000,
+      "bed_dbfs": -30.39
+    },
+    {
+      "cue": "e4",
+      "frame": 19,
+      "reason": "Tag lands",
+      "level_dbfs": -28,
+      "samples": 2400,
+      "bed_dbfs": -28.23
+    },
+    {
+      "cue": "star",
+      "frame": 78,
+      "reason": "Tyre glint",
+      "level_dbfs": -29.3,
+      "samples": 7200,
+      "bed_dbfs": -29.91
+    },
+    {
+      "cue": "thud",
+      "frame": 386,
+      "reason": "Packing-label tick",
+      "level_dbfs": -25.6,
+      "samples": 13600,
+      "bed_dbfs": -26.54
+    },
+    {
+      "cue": "ab",
+      "frame": 456,
+      "reason": "Band sweep",
+      "level_dbfs": -31.6,
+      "samples": 13600,
+      "bed_dbfs": -40.36
+    },
+    {
+      "cue": "ab",
+      "frame": 1102,
+      "reason": "Band sweep",
+      "level_dbfs": -31.6,
+      "samples": 13600,
+      "bed_dbfs": -29.23
+    },
+    {
+      "cue": "ratchet",
+      "frame": 1115,
+      "reason": "Slot 1",
+      "level_dbfs": -28.9,
+      "samples": 8000,
+      "bed_dbfs": -29.06
+    },
+    {
+      "cue": "ratchet",
+      "frame": 1131,
+      "reason": "Slot 2",
+      "level_dbfs": -28.9,
+      "samples": 8000,
+      "bed_dbfs": -28.47
+    },
+    {
+      "cue": "ratchet",
+      "frame": 1148,
+      "reason": "Slot 3",
+      "level_dbfs": -28.9,
+      "samples": 8000,
+      "bed_dbfs": -30.46
+    },
+    {
+      "cue": "ratchet",
+      "frame": 1164,
+      "reason": "Slot 4",
+      "level_dbfs": -28.9,
+      "samples": 8000,
+      "bed_dbfs": -25.7
+    },
+    {
+      "cue": "ratchet",
+      "frame": 1180,
+      "reason": "Slot 5",
+      "level_dbfs": -28.9,
+      "samples": 8000,
+      "bed_dbfs": -27.4
+    },
+    {
+      "cue": "ratchet",
+      "frame": 1196,
+      "reason": "Slot 6",
+      "level_dbfs": -28.9,
+      "samples": 8000,
+      "bed_dbfs": -26.5
+    },
+    {
+      "cue": "oink",
+      "frame": 1201,
+      "reason": "Flying pig",
+      "level_dbfs": -28.2,
+      "samples": 8800,
+      "bed_dbfs": -28.62
+    },
+    {
+      "cue": "thud",
+      "frame": 1234,
+      "reason": "Warranty annulled",
+      "level_dbfs": -25.1,
+      "samples": 13600,
+      "bed_dbfs": -28.28
+    },
+    {
+      "cue": "ab",
+      "frame": 1393,
+      "reason": "Band sweep",
+      "level_dbfs": -31.6,
+      "samples": 13600,
+      "bed_dbfs": -29.36
+    },
+    {
+      "cue": "ab",
+      "frame": 1717,
+      "reason": "Band sweep",
+      "level_dbfs": -31.6,
+      "samples": 13600,
+      "bed_dbfs": -27.52
+    },
+    {
+      "cue": "cursor",
+      "frame": 1730,
+      "reason": "Route plate",
+      "level_dbfs": -27.8,
+      "samples": 3200,
+      "bed_dbfs": -25.77
+    },
+    {
+      "cue": "ab",
+      "frame": 1976,
+      "reason": "Band sweep",
+      "level_dbfs": -31.6,
+      "samples": 13600,
+      "bed_dbfs": -32.26
+    },
+    {
+      "cue": "cursor",
+      "frame": 2380,
+      "reason": "Locator",
+      "level_dbfs": -27.5,
+      "samples": 3200,
+      "bed_dbfs": -29.32
+    },
+    {
+      "cue": "ab",
+      "frame": 2590,
+      "reason": "Band sweep",
+      "level_dbfs": -31.6,
+      "samples": 13600,
+      "bed_dbfs": -32.12
+    },
+    {
+      "cue": "ignition",
+      "frame": 3158,
+      "reason": "New act",
+      "level_dbfs": -25.9,
+      "samples": 24000,
+      "bed_dbfs": -28.79
+    },
+    {
+      "cue": "ba",
+      "frame": 3331,
+      "reason": "Logo",
+      "level_dbfs": -28.5,
+      "samples": 7200,
+      "bed_dbfs": -27.19
+    },
+    {
+      "cue": "thud",
+      "frame": 3342,
+      "reason": "Wheel touches down",
+      "level_dbfs": -27.1,
+      "samples": 8800,
+      "bed_dbfs": -29.75
+    },
+    {
+      "cue": "thud",
+      "frame": 3380,
+      "reason": "Wheel touches down",
+      "level_dbfs": -29.5,
+      "samples": 7200,
+      "bed_dbfs": -27.3
+    },
+    {
+      "cue": "thud",
+      "frame": 3408,
+      "reason": "Wheel touches down",
+      "level_dbfs": -31.900000000000002,
+      "samples": 5600,
+      "bed_dbfs": -26.37
+    },
+    {
+      "cue": "thud",
+      "frame": 3428,
+      "reason": "Wheel touches down",
+      "level_dbfs": -34.3,
+      "samples": 4000,
+      "bed_dbfs": -25.95
+    },
+    {
+      "cue": "quack",
+      "frame": 3535,
+      "reason": "Still under warranty",
+      "level_dbfs": -24.9,
+      "samples": 12000,
+      "bed_dbfs": -36.66
+    }
+  ],
+  "scene_rms_db": {
+    "intro": -19.66,
+    "loop": -18.36,
+    "service": -19.07,
+    "horn": -18.64,
+    "parts": -18.79,
+    "spikes": -17.78,
+    "tour": -19.03,
+    "snow": -18.31,
+    "wing": -19.01,
+    "space": -18.94,
+    "finish": -20.51,
+    "inspect": -19.93,
+    "retest": -18.05,
+    "exit": -19.62
+  }
+}
