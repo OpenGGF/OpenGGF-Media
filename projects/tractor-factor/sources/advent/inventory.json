@@ -1,0 +1,542 @@
+[
+  {
+    "take": "bare",
+    "frames": 3693,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 2954400,
+    "recipe": "400 emerald_hill 0 3330 HHHHHH 120 0 @296:323:17",
+    "sha256": {
+      "film.mkv": "0dc15c491828df7581ae2d7d8007e20b6f4dab43c7a1c590b5a319c0fd3a3c0a",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "95f75967764c9ed5aa832b909083398c3c4eade6c5a608a1b6875227c743dbef",
+      "state.csv": "dd560d5a6b7b465fffd96fd67d7290ed47807bdccdc6492ec7e316550476a9fa"
+    },
+    "cache": [
+      2124,
+      2397
+    ],
+    "repeats": {
+      "loop": {
+        "count": 2,
+        "moving_player": 0,
+        "first": [
+          2395,
+          2396
+        ],
+        "last": [
+          2395,
+          2396
+        ]
+      }
+    }
+  },
+  {
+    "take": "chalet",
+    "frames": 1156,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 924800,
+    "recipe": "400 icecap 0 850 auto 107 0 drive",
+    "sha256": {
+      "film.mkv": "3aeba58f5f9cbe13ba8d41b10b8bfcf2084f67eaa81d73e4f6472e74405f175c",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "c9c8fd2a7b80669bcb968c6d2ee578c289f5c781a48ffeb4d00cd635d0653f58",
+      "state.csv": "27a5f9cc03f5182d7c1fe297bfeb201832f42eabc99628b38210523e9a86d52b"
+    },
+    "cache": [
+      409,
+      603
+    ],
+    "repeats": {
+      "snow": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "croft",
+    "frames": 3900,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 3120000,
+    "recipe": "400 green_hill 0 5050 HHHHPP 122 3 @0:76:1;76:97:17;97:172:1;172:197:17;197:245:1;245:274:17;274:312:1;957:994:17",
+    "sha256": {
+      "film.mkv": "2b0ad114338765c24c311a5921a10c0aa07a157e79719adefa8ff28e469307a9",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "fdfb171111a17bcd06c6f7e0514a8f3a688659758744d753c513c1ab45260ea5",
+      "state.csv": "b89e4455574529c32da45652cae867b9be37064fb356a54bac99457aa402fb25"
+    }
+  },
+  {
+    "take": "double",
+    "frames": 4837,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 3869600,
+    "recipe": "400 emerald_hill 0 4850 HHPPHP 116 32 drive",
+    "sha256": {
+      "film.mkv": "2dc4c963840bfd56b4e34680a7980516f1305246831eb8a071e7014924f105c2",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "f2491582d3a68555dc31a86fe991912c74bea960f0058c79816c2b5bc360fbea",
+      "state.csv": "54f578ae55c027e65903951d683a886ceb2ee332b224423b4ed0ef18b3adc75a"
+    }
+  },
+  {
+    "take": "factory",
+    "frames": 1219,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 975200,
+    "recipe": "400 chemical_plant 0 960 auto 108 0 drive",
+    "sha256": {
+      "film.mkv": "2560727eeef544b7354795ffcefbcddaff2d0347621e1a49ca0c67c01baf60c4",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "809350b519da51ec90a986555b37c867295072f5fbbeb895515c460e91f737f5",
+      "state.csv": "634fb1ed4bf3533c9d8e55661bf4ca4dce0f8a1ff6828807e1d0b6cb3ae1fbe8"
+    },
+    "cache": [
+      452,
+      725
+    ],
+    "repeats": {
+      "tour": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "grove",
+    "frames": 796,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 636800,
+    "recipe": "400 mushroom_hill 0 480 auto 108 0 @85:115:0;160:180:0;212:230:0",
+    "sha256": {
+      "film.mkv": "e05bce21e496659b83d0254742858f802eb61347fff29368c1c9bc09966a5292",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "89be0f871ec11cab6827ba32d3241c6d110980ae2f7c9d1a0b8243a4e73e1cc7",
+      "state.csv": "efe6e7fc8e19b3480e9f6b9f73c20d2d61de8de80139d7d026058bb8025aa6c5"
+    },
+    "cache": [
+      408,
+      681
+    ],
+    "repeats": {
+      "tour": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "island",
+    "frames": 2012,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 1609600,
+    "recipe": "400 angel_island 0 1700 auto 116 0 drive",
+    "sha256": {
+      "film.mkv": "45271d32f1d5aa6ef1c9af3291dbf69749f1f5bb4a3c396f2167870ec020f70f",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "1afc5dcd9b389910f303d1f4c299fc682bd6cb0f51e25ea8d513cc3da2d6604f",
+      "state.csv": "75a3603f1ca76149cdbf1ade239643aa913d6d674daa181a1d343b88aacda267"
+    }
+  },
+  {
+    "take": "lift",
+    "frames": 1052,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 320,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 841600,
+    "recipe": "320 angel_island 0 740 auto 116 0 @466:490:65",
+    "sha256": {
+      "film.mkv": "0f3400bab5c74df8f4361490ab59922a3fded99f0f6ce21c863db83610e10da7",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "c7f847d394deecbf92c63e7483df9adb6fb12b77b84d22af06177c082d35abdc",
+      "state.csv": "73b6c6a975cae774dd1998b4de613ce1836cf174cae4a2dfeee84e63260307d6"
+    }
+  },
+  {
+    "take": "meadow",
+    "frames": 786,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 628800,
+    "recipe": "400 mushroom_hill 0 470 auto 108 0 @81:123:0;148:174:0;194:219:0;240:262:0;282:309:0",
+    "sha256": {
+      "film.mkv": "27d146e214a3deef316ee75170278f0a55badbb29f718e54f4d4c3e6949fdeb4",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "922fa4e8996a3058ac07d68c32a2ecece13b154422c99d72be4a83b0a3bbc65f",
+      "state.csv": "edc2431f93a8f7b8e470d2fe61ecbffc03d6f39b07c1d4c89ac28f54c3d1a7c4"
+    }
+  },
+  {
+    "take": "mushroom",
+    "frames": 1566,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 1252800,
+    "recipe": "400 mushroom_hill 0 1250 auto 108 0 drive",
+    "sha256": {
+      "film.mkv": "770a88781d3414adf6fc134322a425c3e4e9c92f9a26d93801256c0d7fd8dea5",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "d2cc1d9ec2c136bef05ef136410af078f33b8db9b363ada358cf3df075709bda",
+      "state.csv": "4d99db7f2f45496753147b75a71c6b63eac0573e586c1569a8a77b5c7775fb6d"
+    }
+  },
+  {
+    "take": "orchard",
+    "frames": 790,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 632000,
+    "recipe": "400 green_hill 0 5100 auto 322 0 drive",
+    "sha256": {
+      "film.mkv": "333d1bb151ce498e3a2db1d4be803c1c28a84ea8833d3a23d1f9e632057ef014",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "365be2c6dfd5b5a0f62f46be93cbbd76f930cd729ab569dde2c15b23a667302f",
+      "state.csv": "99c7fea4260bb66fbffa9be931b8e9796878194a499d48bd524120d2d2ae6230"
+    }
+  },
+  {
+    "take": "palm",
+    "frames": 3317,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 2653600,
+    "recipe": "400 palmtree_panic 0 3100 auto 108 0 drive",
+    "sha256": {
+      "film.mkv": "0e46c3871f791c319e7b098ebac576bec508067102c4b79b991899d816231827",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "f57a5c5ed1b8acb33d6f1dd9ac0441d1d826169339b7ef47f1accc7f303b96af",
+      "state.csv": "e297fa85c31dfe4f41d76ba569217e30dd1d7eed5a97d05541beac08bf471402"
+    },
+    "cache": [
+      438,
+      761
+    ],
+    "repeats": {
+      "service": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "plane",
+    "frames": 1158,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 320,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 926400,
+    "recipe": "320 sky_chase 0 900 auto 109 0 hold",
+    "sha256": {
+      "film.mkv": "03e5885f989e147edb33d77ffdb2cda55f81995430934c4400f178690035f018",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "1d86674cf85f153ee06de42862b4009e679e5073e1573c93efde37d110114d58",
+      "state.csv": "e915d95abc45cc0850965f032388e0f2c90916ed7d4ac22fbdffb5841c6c7759"
+    },
+    "cache": [
+      430,
+      624
+    ],
+    "repeats": {
+      "wing": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "power",
+    "frames": 1052,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 320,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 841600,
+    "recipe": "320 angel_island 0 740 auto 116 0 @466:541:65",
+    "sha256": {
+      "film.mkv": "afbfe785680a7cf20fb306254fa372af9a6b898e9902dd6d3ab56a1a24ae6a1f",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "dbb966678a8f84a6bfb5eec5c1484ee1356d5d13e80001b74e0a90aa7d4d102a",
+      "state.csv": "8ab721ff54d4804dfa82cb97e8d7eda933df333b7e2140d7a4cd2c44cb469e00"
+    },
+    "cache": [
+      612,
+      950
+    ],
+    "repeats": {
+      "spikes": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "quack",
+    "frames": 2377,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 1901600,
+    "recipe": "400 emerald_hill 0 1880 HHPPHP:126 116 32 drive",
+    "sha256": {
+      "film.mkv": "51a12b7fd38ff528677630172575a7a7bf086fab036d266d4b0f20b11d93296f",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "bbe74f6ee6fddd4dab54852bbfcab8d398fd858a0f42abcf551d1d12c88dfea6",
+      "state.csv": "61206d3a1fc8443293c97af05a88fbf92a16717f367413d4dd015f12b33f690c"
+    },
+    "cache": [
+      1681,
+      2018
+    ],
+    "repeats": {
+      "horn": {
+        "count": 157,
+        "moving_player": 0,
+        "first": [
+          1756,
+          1757,
+          1758,
+          1759,
+          1760
+        ],
+        "last": [
+          1909,
+          1910,
+          1911,
+          1912,
+          1913
+        ]
+      }
+    }
+  },
+  {
+    "take": "spring",
+    "frames": 3804,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 3043200,
+    "recipe": "400 green_hill 0 5050 auto 122 0 @0:76:1;76:97:17;97:172:1;172:197:17;197:245:1;245:274:17;274:312:1;960:990:17",
+    "sha256": {
+      "film.mkv": "233b32215b51233f87e8601514948ed2d83aace8afcc8313b206887206642dbd",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "061622de3d0d7c3e7168eca4ee97f0df69dfb30911b82a9833f99d1df2682334",
+      "state.csv": "77b758bea77204cec3adb8c6f91e5048aaf86de81e0d66cead26fcae9006692e"
+    },
+    "cache": [
+      1626,
+      3744
+    ],
+    "repeats": {
+      "tour": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      },
+      "finish": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      },
+      "inspect": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      },
+      "retest": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "stars",
+    "frames": 1187,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 949600,
+    "recipe": "400 stardust_speedway 0 960 auto 108 0 drive",
+    "sha256": {
+      "film.mkv": "a18c997930feed33862e0765895625f6d2f501c9ac32bf81fd7cfc0659195ff7",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "3f97ad3d78f785defa47489e5c499ad2705cee5aa85d25d61d50c3a6b91efcf8",
+      "state.csv": "149541a6acb197810948d73dfa7bd71d949136fd36bb8dea0217aee099b3cb70"
+    },
+    "cache": [
+      404,
+      677
+    ],
+    "repeats": {
+      "tour": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "unarmed",
+    "frames": 1052,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 320,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 841600,
+    "recipe": "320 angel_island 0 740 auto 116 0 @466:466:65",
+    "sha256": {
+      "film.mkv": "094432e12b8637786bc29a58df4315c63f9fde4634cc6470232e3d5189111e80",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "7cd6a7998a0a2935039746aa79df5f76ec96892e89ff45cf658b2f0bcd03870b",
+      "state.csv": "41a2aacd099b94cd7f65d8ae99c6c10ccbf27f681e5d713df425692626d1018a"
+    },
+    "cache": [
+      674,
+      1012
+    ],
+    "repeats": {
+      "spikes": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "vacuum",
+    "frames": 2125,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 320,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 1700000,
+    "recipe": "320 the_doomsday 0 1860 auto 110 0 drive",
+    "sha256": {
+      "film.mkv": "26700470e561ca955d3d86ab9d7219efd659fb01e12f2f990dfbd294733df72c",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "703def01d813d1c8ac83c541d37894f33595079eebb2026ae354e80627617834",
+      "state.csv": "72c0a0cf4699d6c473acc85191750cc03903287efb9015d3c16f5516e74f990a"
+    },
+    "cache": [
+      844,
+      1084
+    ],
+    "repeats": {
+      "space": {
+        "count": 0,
+        "moving_player": 0,
+        "first": [],
+        "last": []
+      }
+    }
+  },
+  {
+    "take": "zeppelin",
+    "frames": 1410,
+    "video": {
+      "codec_name": "ffv1",
+      "width": 400,
+      "height": 224,
+      "r_frame_rate": "60/1"
+    },
+    "audio_samples": 1128000,
+    "recipe": "400 flying_battery 0 1090 auto 108 0 drive",
+    "sha256": {
+      "film.mkv": "de2e69df632dd42732112a947b86c0625257d99a262a4500697cbba9551fd594",
+      "sample-rate.txt": "2d49661ef80ea1c88c5c58e0853fee703a97492ce2c736e8cc98d7a4c3186add",
+      "sfx.wav": "1fbf3035bb60b22cfb0c2ae09daf60889f22dc4f2088ee0be82d699851d5c8f0",
+      "state.csv": "8259ac4e26dce4c12716a780da7855988d022e65d01802eb2ab82a2cb0099afa"
+    }
+  }
+]
