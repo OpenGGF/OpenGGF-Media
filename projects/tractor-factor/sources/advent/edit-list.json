@@ -1,0 +1,465 @@
+{
+  "title": "Tractor Factor • Roadworthy?",
+  "fades": {
+    "out_to_inspection": [
+      2954,
+      2976
+    ],
+    "in_to_inspection": [
+      2975,
+      2997
+    ],
+    "exit": [
+      3567,
+      3589
+    ]
+  },
+  "engine": "cacc2e9fb260593d00c3b1c987eb8fd5d7d90448",
+  "jar_sha256": "72eb98e378cebff18e2b3dae9cf3ae20df232cc0528b1e8d717848f5766e4f2f",
+  "fps": 60,
+  "frames": 3589,
+  "duration_seconds": 59.81666666666667,
+  "range": "zero-based [first, end) at 60 Hz",
+  "chapters": [
+    {
+      "name": "Tractor Factor",
+      "start": 0,
+      "end": 194
+    },
+    {
+      "name": "This way up",
+      "start": 194,
+      "end": 453
+    },
+    {
+      "name": "Ring for service",
+      "start": 453,
+      "end": 776
+    },
+    {
+      "name": "Test the horn",
+      "start": 776,
+      "end": 1099
+    },
+    {
+      "name": "Optional extras",
+      "start": 1099,
+      "end": 1390
+    },
+    {
+      "name": "Spike test",
+      "start": 1390,
+      "end": 1714
+    },
+    {
+      "name": "World Tour",
+      "start": 1714,
+      "end": 1973
+    },
+    {
+      "name": "Stay in the field",
+      "start": 1973,
+      "end": 2587
+    },
+    {
+      "name": "Roadworthy?",
+      "start": 2587,
+      "end": 2975
+    },
+    {
+      "name": "A second opinion",
+      "start": 2975,
+      "end": 3315
+    },
+    {
+      "name": "OpenGGF 0.8",
+      "start": 3315,
+      "end": 3589
+    }
+  ],
+  "edit": [
+    {
+      "start": 0,
+      "key": "intro",
+      "take": "",
+      "first": 0,
+      "line": "",
+      "purpose": "Unnumbered bonus. Replace the door grid with the moving shed model.",
+      "cut": "cut",
+      "end": 194,
+      "frames": 194,
+      "intervals": []
+    },
+    {
+      "start": 194,
+      "key": "loop",
+      "take": "bare",
+      "first": 2124,
+      "line": "THIS WAY UP",
+      "purpose": "Mount the packing label to the measured ground angle through Emerald Hill.",
+      "cut": "peel",
+      "end": 453,
+      "frames": 259,
+      "intervals": [
+        {
+          "take": "bare",
+          "first": 2124,
+          "end": 2383,
+          "tail": 14
+        }
+      ]
+    },
+    {
+      "start": 453,
+      "key": "service",
+      "take": "palm",
+      "first": 438,
+      "line": "FIRST SERVICE AT 5 RINGS",
+      "purpose": "Show all five pickups through the spanner, first upgrade and thumbs-up in Palmtree Panic.",
+      "cut": "bands",
+      "end": 776,
+      "frames": 323,
+      "intervals": [
+        {
+          "take": "palm",
+          "first": 438,
+          "end": 761,
+          "tail": 0
+        }
+      ]
+    },
+    {
+      "start": 776,
+      "key": "horn",
+      "take": "quack",
+      "first": 1681,
+      "line": "TEST THE HORN",
+      "purpose": "Stop on the actual choice between the disco biscuit and the emergency duck. Leave the first quack alone.",
+      "cut": "cut",
+      "end": 1099,
+      "frames": 323,
+      "intervals": [
+        {
+          "take": "quack",
+          "first": 1681,
+          "end": 2004,
+          "tail": 14
+        }
+      ]
+    },
+    {
+      "start": 1099,
+      "key": "parts",
+      "take": "",
+      "first": 0,
+      "line": "64 BUILDS",
+      "purpose": "Six binary choices. Each clunk adds a part to the original shed preview. Stamp the warranty.",
+      "cut": "bands",
+      "end": 1390,
+      "frames": 291,
+      "intervals": []
+    },
+    {
+      "start": 1390,
+      "key": "spikes",
+      "take": "",
+      "first": 0,
+      "line": "SPIKE TEST",
+      "purpose": "Compare two drives at the same rows in Angel Island. State counts destroyed spike objects.",
+      "cut": "bands",
+      "end": 1714,
+      "frames": 324,
+      "intervals": [
+        {
+          "take": "unarmed",
+          "first": 674,
+          "end": 998,
+          "tail": 14
+        },
+        {
+          "take": "power",
+          "first": 612,
+          "end": 936,
+          "tail": 14
+        }
+      ]
+    },
+    {
+      "start": 1714,
+      "key": "tour",
+      "take": "",
+      "first": 0,
+      "line": "4 GAMES     87 STOPS",
+      "purpose": "The World Tour with all four games present. Four live cameras, one sound source.",
+      "cut": "bands",
+      "end": 1973,
+      "frames": 259,
+      "intervals": [
+        {
+          "take": "spring",
+          "first": 1626,
+          "end": 1885,
+          "tail": 14
+        },
+        {
+          "take": "factory",
+          "first": 452,
+          "end": 711,
+          "tail": 14
+        },
+        {
+          "take": "grove",
+          "first": 408,
+          "end": 667,
+          "tail": 14
+        },
+        {
+          "take": "stars",
+          "first": 404,
+          "end": 663,
+          "tail": 14
+        }
+      ]
+    },
+    {
+      "start": 1973,
+      "key": "snow",
+      "take": "chalet",
+      "first": 409,
+      "line": "STAY IN THE FIELD",
+      "purpose": "IceCap is not a field. Carry the instruction over the cut to Sky Chase.",
+      "cut": "bands",
+      "end": 2167,
+      "frames": 194,
+      "intervals": [
+        {
+          "take": "chalet",
+          "first": 409,
+          "end": 603,
+          "tail": 0
+        }
+      ]
+    },
+    {
+      "start": 2167,
+      "key": "wing",
+      "take": "plane",
+      "first": 430,
+      "line": "STAY IN THE FIELD",
+      "purpose": "Reveal what the wheels are resting on.",
+      "cut": "cut",
+      "end": 2361,
+      "frames": 194,
+      "intervals": [
+        {
+          "take": "plane",
+          "first": 430,
+          "end": 624,
+          "tail": 0
+        }
+      ]
+    },
+    {
+      "start": 2361,
+      "key": "space",
+      "take": "vacuum",
+      "first": 844,
+      "line": "THE FIELD",
+      "purpose": "Point back at the field from The Doomsday.",
+      "cut": "cut",
+      "end": 2587,
+      "frames": 226,
+      "intervals": [
+        {
+          "take": "vacuum",
+          "first": 844,
+          "end": 1070,
+          "tail": 14
+        }
+      ]
+    },
+    {
+      "start": 2587,
+      "key": "finish",
+      "take": "spring",
+      "first": 2362,
+      "line": "ROADWORTHY?",
+      "purpose": "Keep the whole approach. Cut in on the signpost and back out for the game’s own answer.",
+      "cut": "bands",
+      "end": 2975,
+      "frames": 388,
+      "intervals": [
+        {
+          "take": "spring",
+          "first": 2362,
+          "end": 2750,
+          "tail": 0
+        }
+      ]
+    },
+    {
+      "start": 2975,
+      "key": "inspect",
+      "take": "spring",
+      "first": 3146,
+      "line": "",
+      "purpose": "Yield the floor to Knuckles, including the two flat honks.",
+      "cut": "cut",
+      "end": 3158,
+      "frames": 183,
+      "intervals": [
+        {
+          "take": "spring",
+          "first": 3146,
+          "end": 3329,
+          "tail": 0
+        }
+      ]
+    },
+    {
+      "start": 3158,
+      "key": "retest",
+      "take": "spring",
+      "first": 3573,
+      "line": "RETEST",
+      "purpose": "The same run in Act 2. Show the empty level-one gauge and bare tractor.",
+      "cut": "cut",
+      "end": 3315,
+      "frames": 157,
+      "intervals": [
+        {
+          "take": "spring",
+          "first": 3573,
+          "end": 3730,
+          "tail": 14
+        }
+      ]
+    },
+    {
+      "start": 3315,
+      "key": "exit",
+      "take": "",
+      "first": 0,
+      "line": "0.8  BUNDLED MOD  openggf.com",
+      "purpose": "One wheel escapes into the end card.",
+      "cut": "peel",
+      "end": 3589,
+      "frames": 274,
+      "intervals": []
+    }
+  ],
+  "holds": [
+    [
+      "loop",
+      8,
+      177,
+      "THIS WAY UP"
+    ],
+    [
+      "service",
+      17,
+      -8,
+      "FIRST SERVICE AT 5 RINGS"
+    ],
+    [
+      "horn",
+      12,
+      -8,
+      "TEST THE HORN"
+    ],
+    [
+      "parts",
+      18,
+      -8,
+      "64 BUILDS"
+    ],
+    [
+      "parts",
+      138,
+      -4,
+      "WARRANTY VOID"
+    ],
+    [
+      "spikes",
+      18,
+      -8,
+      "SPIKE TEST  COAST  HOLD X TO BOOST  SPIKES BROKEN"
+    ],
+    [
+      "tour",
+      18,
+      -8,
+      "4 GAMES     87 STOPS"
+    ],
+    [
+      "snow",
+      17,
+      -4,
+      "STAY IN THE FIELD"
+    ],
+    [
+      "space",
+      22,
+      -10,
+      "THE FIELD"
+    ],
+    [
+      "finish",
+      17,
+      -22,
+      "ROADWORTHY?"
+    ],
+    [
+      "inspect",
+      21,
+      -8,
+      "SECOND OPINION"
+    ],
+    [
+      "retest",
+      15,
+      -8,
+      "RETEST"
+    ],
+    [
+      "exit",
+      22,
+      -22,
+      "0.8  BUNDLED MOD  openggf.com"
+    ]
+  ],
+  "events": {
+    "service": [
+      615,
+      652,
+      662
+    ],
+    "horn": [
+      1755,
+      1788,
+      1914,
+      1926,
+      1949
+    ],
+    "spikes": {
+      "unarmed": [
+        803
+      ],
+      "power": [
+        795,
+        806
+      ]
+    },
+    "finish": [
+      2421,
+      2631,
+      2640
+    ],
+    "inspect": [
+      3200
+    ],
+    "retest": [
+      3573
+    ]
+  }
+}

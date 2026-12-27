@@ -16606,3 +16606,101 @@ tractor-factor,tractor-factor/signpost,support/fonts/FiraSansCompressed-Heavy.tt
 tractor-factor,tractor-factor/signpost,support/fonts/FiraSansCompressed-HeavyItalic.ttf,editorial font,559652,1
 tractor-factor,tractor-factor/signpost,support/projects/brand/kit/openggf-wordmark-2400.png,OpenGGF still wordmark,103146,1
 tractor-factor,tractor-factor/signpost,support/projects/brand/kit/openggf-flourish-in-idle-out-alpha.webm,OpenGGF animated wordmark,654922,1
+tractor-factor,tractor-factor/advent,captures/bare/film.mkv,60 fps FFV1 take,317578860,1
+tractor-factor,tractor-factor/advent,captures/bare/sfx.wav,48 kHz stereo gameplay effects,11817678,1
+tractor-factor,tractor-factor/advent,captures/bare/state.csv,per-frame input and run state,526971,1
+tractor-factor,tractor-factor/advent,captures/bare/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/chalet/film.mkv,60 fps FFV1 take,63683032,1
+tractor-factor,tractor-factor/advent,captures/chalet/sfx.wav,48 kHz stereo gameplay effects,3699278,1
+tractor-factor,tractor-factor/advent,captures/chalet/state.csv,per-frame input and run state,158889,1
+tractor-factor,tractor-factor/advent,captures/chalet/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/croft/film.mkv,60 fps FFV1 take,304367326,1
+tractor-factor,tractor-factor/advent,captures/croft/sfx.wav,48 kHz stereo gameplay effects,12480078,1
+tractor-factor,tractor-factor/advent,captures/croft/state.csv,per-frame input and run state,545481,1
+tractor-factor,tractor-factor/advent,captures/croft/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/double/film.mkv,60 fps FFV1 take,408282231,1
+tractor-factor,tractor-factor/advent,captures/double/sfx.wav,48 kHz stereo gameplay effects,15478478,1
+tractor-factor,tractor-factor/advent,captures/double/state.csv,per-frame input and run state,689911,1
+tractor-factor,tractor-factor/advent,captures/double/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/factory/film.mkv,60 fps FFV1 take,88339161,1
+tractor-factor,tractor-factor/advent,captures/factory/sfx.wav,48 kHz stereo gameplay effects,3900878,1
+tractor-factor,tractor-factor/advent,captures/factory/state.csv,per-frame input and run state,171767,1
+tractor-factor,tractor-factor/advent,captures/factory/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/grove/film.mkv,60 fps FFV1 take,62566497,1
+tractor-factor,tractor-factor/advent,captures/grove/sfx.wav,48 kHz stereo gameplay effects,2547278,1
+tractor-factor,tractor-factor/advent,captures/grove/state.csv,per-frame input and run state,109060,1
+tractor-factor,tractor-factor/advent,captures/grove/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/island/film.mkv,60 fps FFV1 take,212112149,1
+tractor-factor,tractor-factor/advent,captures/island/sfx.wav,48 kHz stereo gameplay effects,6438478,1
+tractor-factor,tractor-factor/advent,captures/island/state.csv,per-frame input and run state,279909,1
+tractor-factor,tractor-factor/advent,captures/island/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/lift/film.mkv,60 fps FFV1 take,86024194,1
+tractor-factor,tractor-factor/advent,captures/lift/sfx.wav,48 kHz stereo gameplay effects,3366478,1
+tractor-factor,tractor-factor/advent,captures/lift/state.csv,per-frame input and run state,147936,1
+tractor-factor,tractor-factor/advent,captures/lift/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/meadow/film.mkv,60 fps FFV1 take,59798711,1
+tractor-factor,tractor-factor/advent,captures/meadow/sfx.wav,48 kHz stereo gameplay effects,2515278,1
+tractor-factor,tractor-factor/advent,captures/meadow/state.csv,per-frame input and run state,107532,1
+tractor-factor,tractor-factor/advent,captures/meadow/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/mushroom/film.mkv,60 fps FFV1 take,143739872,1
+tractor-factor,tractor-factor/advent,captures/mushroom/sfx.wav,48 kHz stereo gameplay effects,5011278,1
+tractor-factor,tractor-factor/advent,captures/mushroom/state.csv,per-frame input and run state,217220,1
+tractor-factor,tractor-factor/advent,captures/mushroom/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/orchard/film.mkv,60 fps FFV1 take,42359790,1
+tractor-factor,tractor-factor/advent,captures/orchard/sfx.wav,48 kHz stereo gameplay effects,2528078,1
+tractor-factor,tractor-factor/advent,captures/orchard/state.csv,per-frame input and run state,103821,1
+tractor-factor,tractor-factor/advent,captures/orchard/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/palm/film.mkv,60 fps FFV1 take,228662029,1
+tractor-factor,tractor-factor/advent,captures/palm/sfx.wav,48 kHz stereo gameplay effects,10614478,1
+tractor-factor,tractor-factor/advent,captures/palm/state.csv,per-frame input and run state,476639,1
+tractor-factor,tractor-factor/advent,captures/palm/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/plane/film.mkv,60 fps FFV1 take,29864545,1
+tractor-factor,tractor-factor/advent,captures/plane/sfx.wav,48 kHz stereo gameplay effects,3705678,1
+tractor-factor,tractor-factor/advent,captures/plane/state.csv,per-frame input and run state,147600,1
+tractor-factor,tractor-factor/advent,captures/plane/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/power/film.mkv,60 fps FFV1 take,84974459,1
+tractor-factor,tractor-factor/advent,captures/power/sfx.wav,48 kHz stereo gameplay effects,3366478,1
+tractor-factor,tractor-factor/advent,captures/power/state.csv,per-frame input and run state,148369,1
+tractor-factor,tractor-factor/advent,captures/power/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/quack/film.mkv,60 fps FFV1 take,182021154,1
+tractor-factor,tractor-factor/advent,captures/quack/sfx.wav,48 kHz stereo gameplay effects,7606478,1
+tractor-factor,tractor-factor/advent,captures/quack/state.csv,per-frame input and run state,336674,1
+tractor-factor,tractor-factor/advent,captures/quack/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/spring/film.mkv,60 fps FFV1 take,302338979,1
+tractor-factor,tractor-factor/advent,captures/spring/sfx.wav,48 kHz stereo gameplay effects,12172878,1
+tractor-factor,tractor-factor/advent,captures/spring/state.csv,per-frame input and run state,531631,1
+tractor-factor,tractor-factor/advent,captures/spring/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/stars/film.mkv,60 fps FFV1 take,94384220,1
+tractor-factor,tractor-factor/advent,captures/stars/sfx.wav,48 kHz stereo gameplay effects,3798478,1
+tractor-factor,tractor-factor/advent,captures/stars/state.csv,per-frame input and run state,167241,1
+tractor-factor,tractor-factor/advent,captures/stars/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/unarmed/film.mkv,60 fps FFV1 take,92190859,1
+tractor-factor,tractor-factor/advent,captures/unarmed/sfx.wav,48 kHz stereo gameplay effects,3366478,1
+tractor-factor,tractor-factor/advent,captures/unarmed/state.csv,per-frame input and run state,146921,1
+tractor-factor,tractor-factor/advent,captures/unarmed/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/vacuum/film.mkv,60 fps FFV1 take,74981646,1
+tractor-factor,tractor-factor/advent,captures/vacuum/sfx.wav,48 kHz stereo gameplay effects,6800078,1
+tractor-factor,tractor-factor/advent,captures/vacuum/state.csv,per-frame input and run state,305995,1
+tractor-factor,tractor-factor/advent,captures/vacuum/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,captures/zeppelin/film.mkv,60 fps FFV1 take,95643538,1
+tractor-factor,tractor-factor/advent,captures/zeppelin/sfx.wav,48 kHz stereo gameplay effects,4512078,1
+tractor-factor,tractor-factor/advent,captures/zeppelin/state.csv,per-frame input and run state,201186,1
+tractor-factor,tractor-factor/advent,captures/zeppelin/sample-rate.txt,capture sample rate,6,1
+tractor-factor,tractor-factor/advent,inputs/OpenGGF-cacc2e9fb.jar,"OpenGGF all-mods JVM build, cacc2e9fb2",96067263,1
+tractor-factor,tractor-factor/advent,inputs/fonts/FiraSans-Bold.ttf,editorial font,489720,1
+tractor-factor,tractor-factor/advent,inputs/fonts/FiraSansExtraCondensed-Black.ttf,editorial font,516808,1
+tractor-factor,tractor-factor/advent,inputs/fonts/FiraSansExtraCondensed-BlackItalic.ttf,editorial font,539564,1
+tractor-factor,tractor-factor/advent,inputs/brand/openggf-avatar-circle-1024.png,OpenGGF still artwork,93918,1
+tractor-factor,tractor-factor/advent,inputs/brand/openggf-wordmark.svg,OpenGGF still artwork,12602,1
+tractor-factor,tractor-factor/advent,audio/mix.wav,48 kHz stereo mix,22969644,1
+tractor-factor,tractor-factor/advent,audio/stereo.m4a,shared AAC master,1895896,1
+tractor-factor,tractor-factor/advent,delivery/OpenGGF-Tractor-Factor-16x9.mp4,"Advent bonus, 1080p60",95537290,1
+tractor-factor,tractor-factor/advent,delivery/thumbnails/A-Roadworthy-16x9.png,thumbnail candidate,264449,1
+tractor-factor,tractor-factor/advent,delivery/thumbnails/B-Emergency-Duck-16x9.png,thumbnail candidate,768804,1
+tractor-factor,tractor-factor/advent,delivery/thumbnails/C-Tractor-Factor-16x9.png,thumbnail candidate,771516,1
+tractor-factor,tractor-factor/advent,review/16x9/*.jpg,playback contact sheets and cut checks,9378408,12
+tractor-factor,tractor-factor/advent,delivery/OpenGGF-Tractor-Factor-9x16.mp4,"Advent bonus, 1080p60",132864430,1
+tractor-factor,tractor-factor/advent,delivery/thumbnails/A-Roadworthy-9x16.png,thumbnail candidate,131541,1
+tractor-factor,tractor-factor/advent,delivery/thumbnails/B-Emergency-Duck-9x16.png,thumbnail candidate,763717,1
+tractor-factor,tractor-factor/advent,delivery/thumbnails/C-Tractor-Factor-9x16.png,thumbnail candidate,750519,1
+tractor-factor,tractor-factor/advent,review/9x16/*.jpg,playback contact sheets and cut checks,9186907,12

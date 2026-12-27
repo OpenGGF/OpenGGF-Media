@@ -80200,8 +80200,8 @@
     "path": "projects/tractor-factor/README.md",
     "root": "tractor-factor/promo",
     "original_path": "(archive index)",
-    "bytes": 2491,
-    "sha256": "ee5334664b41808c093b5ea2fe6805526480c82e19ffe7d2730e094aad421a9e",
+    "bytes": 3361,
+    "sha256": "75ee9550efc0fe17f4d008d298efda033c3cc7f2b85bda49732514e26b5bf9fb",
     "snapshot": "written"
   },
   {
@@ -80554,6 +80554,374 @@
     "original_path": "workshop.py",
     "bytes": 10968,
     "sha256": "a80beed579f66100220f418f0c228abc7c1bdcf76ea8aa8b4f832aefe5b18155",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/README.md",
+    "root": "tractor-factor/advent",
+    "original_path": "source/README.md",
+    "bytes": 7828,
+    "sha256": "5e058bb46e3e75c342ebd3075a91d12558ad30b555c53d3273e75614461b7940",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/SHA256SUMS",
+    "root": "tractor-factor/advent",
+    "original_path": "source/SHA256SUMS",
+    "bytes": 806,
+    "sha256": "b1ba59cd952da4f4eafe8050ab0afd3b1bedec8ca36733e763d0c185195eb5d2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/SafetyFilm.java",
+    "root": "tractor-factor/advent",
+    "original_path": "source/SafetyFilm.java",
+    "bytes": 11351,
+    "sha256": "604aa8938154bef77a2ea02668f793b34a98d4353e420dbd5237947702da3245",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/captions.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/captions.py",
+    "bytes": 5793,
+    "sha256": "c9ed32da386db9cce77d68eaf364cc43717963c5d399da1a262892a7b025b239",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/capture.sh",
+    "root": "tractor-factor/advent",
+    "original_path": "source/capture.sh",
+    "bytes": 1618,
+    "sha256": "e3dadf80bd18c124f38746b7926f3bb9d2265c32e9ef7ad0e5a37850ea50c501",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/chapters.ffmeta",
+    "root": "tractor-factor/advent",
+    "original_path": "source/chapters.ffmeta",
+    "bytes": 771,
+    "sha256": "7f0a05f0f2a6c9b0fe84de5339b1e917e7161107d9e82c5bfa391c2fef589cdf",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/covers.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/covers.py",
+    "bytes": 7946,
+    "sha256": "8bb9238a6a4373121d4c7ad5c516a68a8e105da525ae0d42e5172d74497e0268",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/dependencies.csv",
+    "root": "tractor-factor/advent",
+    "original_path": "source/dependencies.csv",
+    "bytes": 73088,
+    "sha256": "cd6c426114457b049dc5bab837966c39f06557aa0450a7d916244cb1b0141561",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/dependencies.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/dependencies.py",
+    "bytes": 2536,
+    "sha256": "349a60b1a18248784d3cd2f99aa20a02fcd6a683b4976952da371e9c0c281219",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/edit-list.json",
+    "root": "tractor-factor/advent",
+    "original_path": "source/edit-list.json",
+    "bytes": 8848,
+    "sha256": "4085c53f249dd0670bc21b386f57d4459ce862237b2941fabe545667bec51613",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/edit.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/edit.py",
+    "bytes": 20452,
+    "sha256": "609bfdc522eb2779c2eff6cc64f65e8674e7104dbcde3ee4cae7ca63a1870200",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/effects.en.srt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/effects.en.srt",
+    "bytes": 1418,
+    "sha256": "8304c3e8f91f4ab2501ea65e310e08c926602424a75a0d4a7c026cfc6081d2c3",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/field.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/field.py",
+    "bytes": 1932,
+    "sha256": "6e8aa1effa20f25cfe7e7fbe858e9a9810102bcd51d3117833fd1b5d507e4be6",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/bare.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/bare.txt",
+    "bytes": 49,
+    "sha256": "c836b3588da6f9a03e937b5b2aeec75b0d7387e3d3cc72251e1d03e841a7cd51",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/chalet.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/chalet.txt",
+    "bytes": 34,
+    "sha256": "dfc62900a2fb3ed52a52ecd2af7c74e65b1ac93823c63e35ca74d8249cab39ef",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/croft.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/croft.txt",
+    "bytes": 114,
+    "sha256": "a3430564abff27635ff966802b8c8d3f2d9463e85ca1c89b40c06023742dd3d1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/double.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/double.txt",
+    "bytes": 44,
+    "sha256": "6a90b2bf3ea10494d37894593b496c97b30210729a212942760c140edeba2e2a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/factory.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/factory.txt",
+    "bytes": 42,
+    "sha256": "574066e41337d70e44d92dd62cac3ac6e7e7598809129720e0664674856bd05b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/grove.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/grove.txt",
+    "bytes": 65,
+    "sha256": "71c596201bb29051b2952f20e5dffb82aeb873ec484684fe2b976daa574cea5c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/island.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/island.txt",
+    "bytes": 41,
+    "sha256": "905be0ef0b46baedec853c8f661d037bc5ca595bc3f50d62aff21ebc1d91e2c8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/lift.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/lift.txt",
+    "bytes": 46,
+    "sha256": "18be28d79eea085f627f9a5da1fcf9f4ab5cc3ee2d3da0101ee1012167af6043",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/meadow.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/meadow.txt",
+    "bytes": 85,
+    "sha256": "bf5b5fd7f84d5942d414d22be164b79d8bdd7e256a248ce1015ea980991ef8eb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/mushroom.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/mushroom.txt",
+    "bytes": 42,
+    "sha256": "72056c9685c14cff45674097fa9e172288eed8de256363559fb11f2654a0b068",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/orchard.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/orchard.txt",
+    "bytes": 39,
+    "sha256": "ccc3ca8c265a69d5841efa7c8da325229b15508edf6fd6224bd9b1c7dcd58827",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/palm.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/palm.txt",
+    "bytes": 43,
+    "sha256": "cf221ac5419d8c8ad5529a69910b681ec910aaa7a4218c849e6d2aaf1df6724a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/plane.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/plane.txt",
+    "bytes": 36,
+    "sha256": "00b95af1502cae62cd6643a3291379e91f1693bb76cd1e1a041c0f4f2ad7e762",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/power.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/power.txt",
+    "bytes": 46,
+    "sha256": "55675cbf9a86554efaba7931c082853732ea10adc2a5db4d6902fc1263e420c5",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/quack.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/quack.txt",
+    "bytes": 48,
+    "sha256": "bb48a15db456486df05513ec4cd8de42aa189e83a86c9222440564f7f7fd2cfe",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/spring.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/spring.txt",
+    "bytes": 112,
+    "sha256": "851c3d4650bf856528d46950eb1cb6a8040b23a802f70decf01ee874d222fb4d",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/stars.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/stars.txt",
+    "bytes": 45,
+    "sha256": "a4d1d883bd830d21fa2d273c2019d3e67ab9cf7ce4780c68a483ef835caf4f39",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/unarmed.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/unarmed.txt",
+    "bytes": 46,
+    "sha256": "674ab241259cb4500c5bd97191c1a8ab26aca982c09d501151c827aedeb85ab7",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/vacuum.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/vacuum.txt",
+    "bytes": 41,
+    "sha256": "8de67205d11ed1bf01c81e9723fe4276fbcdb92277a1ce56b29c89f649882cd1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inputs/zeppelin.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inputs/zeppelin.txt",
+    "bytes": 43,
+    "sha256": "a472130dc3ee89e4cd7b95a46958a58042d2c3e832e279e67b905406e761301b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/inventory.json",
+    "root": "tractor-factor/advent",
+    "original_path": "source/inventory.json",
+    "bytes": 15614,
+    "sha256": "01d646110c97f166aee938e37e8fee2201b67795ff2898c0b7c8c257265486df",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/mix.json",
+    "root": "tractor-factor/advent",
+    "original_path": "source/mix.json",
+    "bytes": 8026,
+    "sha256": "f718b2805c2eb3290897634390a57a5d752918ce91afdf3741759d50535b1ded",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/mix.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/mix.py",
+    "bytes": 10401,
+    "sha256": "42c65a15b409a2a617f44d4afbd9239830ea5fcf77bec9ca4c9d296aefe5458c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/prepare.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/prepare.py",
+    "bytes": 4221,
+    "sha256": "af5bf15549736398fa135ad6facf64391e8dc7de7d4578f05bd67e2bfe1d7ca2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/projection.lua",
+    "root": "tractor-factor/advent",
+    "original_path": "source/projection.lua",
+    "bytes": 1078,
+    "sha256": "2a7ffa8aa3b26d8cd79eb5c8dc60e547d19d763d72f97dea71d68443bc918d14",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/projection.sh",
+    "root": "tractor-factor/advent",
+    "original_path": "source/projection.sh",
+    "bytes": 867,
+    "sha256": "b465b6e15aa653336a818c53c88734300cb0ab2fb31926b81ea072c658852638",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/render.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/render.py",
+    "bytes": 6348,
+    "sha256": "8514bd27aadd153c4b3beb43ac38fc8035c3420db249ccbb9296f54db0bb71af",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/requirements.txt",
+    "root": "tractor-factor/advent",
+    "original_path": "source/requirements.txt",
+    "bytes": 42,
+    "sha256": "b382ec0ef9106d2433c13d851d0de8ebd00b4b7128f73401f42ff532ae37254d",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/slates.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/slates.py",
+    "bytes": 11789,
+    "sha256": "946c89b9c8810f606e6a641579b4e0ebf8f3340a5f0960b902ed862fe936d7c9",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/timeline.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/timeline.py",
+    "bytes": 11133,
+    "sha256": "d6b70792e3005da460f34e1dde28e500cff01f8da0cdba99e3de82ecd3add96c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/verified.json",
+    "root": "tractor-factor/advent",
+    "original_path": "source/verified.json",
+    "bytes": 48284,
+    "sha256": "1605c685f9f41f1c7fabf72afc3bb80b956faacae4434693f31a6692eb2f3e20",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/verify.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/verify.py",
+    "bytes": 16678,
+    "sha256": "648923d39840a3c42a8f21b787bb9d2b5352b59de1e2ee8dd7a7aa688c10283a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/tractor-factor/sources/advent/workbench.py",
+    "root": "tractor-factor/advent",
+    "original_path": "source/workbench.py",
+    "bytes": 13029,
+    "sha256": "35141dad2e124f2411f6477f34f2142efbe3d2d5f0f959f9851cc75c29cb659c",
     "snapshot": "byte-copy"
   }
 ]
