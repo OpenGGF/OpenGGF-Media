@@ -80923,5 +80923,421 @@
     "bytes": 13029,
     "sha256": "35141dad2e124f2411f6477f34f2142efbe3d2d5f0f959f9851cc75c29cb659c",
     "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/copy/alt-text.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "copy/alt-text.txt",
+    "bytes": 994,
+    "sha256": "5dcb3af0e71155bf229ea3605fe6a320e10203f93630a3c0427b1f035c8ec77f",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/copy/youtube.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "copy/youtube.txt",
+    "bytes": 1706,
+    "sha256": "bba2e793aadbfa86d7ff0733d91c5df8d72c9cec9e85be047cd8c57e4f96484c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/archive.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/archive.py",
+    "bytes": 6563,
+    "sha256": "9f4922dd1132f3918bba0f23cf7f7bec2bf2b091dce4c692f092d407cd091aba",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/audio_check.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/audio_check.py",
+    "bytes": 1302,
+    "sha256": "bc7028bb4cdef9a7c212808c4bafd298d9f0ffb1029084df9b6c1f608505f9db",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/cap.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/cap.sh",
+    "bytes": 1349,
+    "sha256": "573481c2771ecbcdba6e8ef4d7a7cafa7dda5ac7b84736b8950f37858cf8b28d",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/cap2.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/cap2.sh",
+    "bytes": 1357,
+    "sha256": "c0ec68933b6bb3d5512fd4c4209e5ace18476dd5d291bf9cc449a92e6e84f2eb",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/checks/verify-16x9.json",
+    "root": "will-it-run/showcase",
+    "original_path": "source/checks/verify-16x9.json",
+    "bytes": 1365,
+    "sha256": "473c4a65113bfed714a20b8588708b877295fb6a497c9229451c9245bd3d7bc5",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/checks/verify-9x16.json",
+    "root": "will-it-run/showcase",
+    "original_path": "source/checks/verify-9x16.json",
+    "bytes": 1312,
+    "sha256": "d063ce38acba10a5847a8be4058ef526cc48cd827ae1ce6e591f5477dc3f6a1a",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/cmp.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/cmp.py",
+    "bytes": 897,
+    "sha256": "c1edfe561e85d97c64477781b352ad39628b945c1a9ba6286971962cb621c0ca",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/cmpx.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/cmpx.py",
+    "bytes": 897,
+    "sha256": "296791aa310ce27b6f69089444a9ebd01206952d2db4546372fab6770a798388",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/finish.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/finish.sh",
+    "bytes": 795,
+    "sha256": "694384d2f8b86cf87ee55605fb2d73fa359bead03aa6207013546b53e47d0758",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/gen.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/gen.py",
+    "bytes": 8021,
+    "sha256": "b58045b3c45e30fa8e660782d64336946dea69b5a7ca6bbb056b2cf35f1aea97",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/assets/o-quills-mark.svg",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/assets/o-quills-mark.svg",
+    "bytes": 3138,
+    "sha256": "0ffe9c0f7c97bedaa4c9e461125e64efb6a873421970ad9dbee259c8689f5e17",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/house_style.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/house_style.py",
+    "bytes": 253913,
+    "sha256": "c175729f98abb1a7376b178966cb58f550ca1c9bf32e2b6eea1ecdf09fe85977",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/ruler.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/ruler.py",
+    "bytes": 751,
+    "sha256": "be6f5af380f99f51c85849fcae7d3a5ca08b0aa9dd583e8a45de24874fd0d5a4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/thumb_util.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/thumb_util.py",
+    "bytes": 5363,
+    "sha256": "a4df7206280f0bd45b774c77ad06d985a32a0d45c8316032dc7be0a44c5711b1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/thumbnail.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/thumbnail.py",
+    "bytes": 3579,
+    "sha256": "44d6d0e8368047aee2c595d49e9fe28eacb1496ac133e0e2ee64af2e16b1b9b4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/verify_wir.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/verify_wir.py",
+    "bytes": 4892,
+    "sha256": "5bf0cc2fc34504bf6f9a122ef792af641e989e9a4abbcf6d1ac540e074c0170c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/hs/wir_thumbs.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/hs/wir_thumbs.py",
+    "bytes": 3015,
+    "sha256": "40e4b2082d464156a9cc0b6c1237e59107e03363a0840a7cfe66e80d26be2e42",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/mkcopy.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/mkcopy.py",
+    "bytes": 5064,
+    "sha256": "489054d34a6701d40ca32cdca6a73b586460341c1a41d72d48c3db6208403dae",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/next.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/next.sh",
+    "bytes": 744,
+    "sha256": "b3a52c77c1cc1dc99af87675d5f7c3ca11bdafd43a5a6a14215e0564d70a6e40",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/off.cfg",
+    "root": "will-it-run/showcase",
+    "original_path": "source/off.cfg",
+    "bytes": 106,
+    "sha256": "d3f21a605eeac6b16e669b08e68593e4cc4319b18e275069f2b821abfff0ed25",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/on.cfg",
+    "root": "will-it-run/showcase",
+    "original_path": "source/on.cfg",
+    "bytes": 106,
+    "sha256": "bc5e1cf1d73ae223b37de5617787a2eb0011138ef11d6f1639b32689bbe7d5b1",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/patch_9x16.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/patch_9x16.py",
+    "bytes": 3383,
+    "sha256": "dbcefdb5efe03ef19290a38efec574df9e191b96a160cf690f4d24535ae308b8",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/patch_card.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/patch_card.py",
+    "bytes": 1929,
+    "sha256": "e6727a1ada353de7b2fb9300c823df6dbae39f3e19671f96ac0661bfb85fb5c2",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/patch_hs.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/patch_hs.py",
+    "bytes": 7584,
+    "sha256": "8dd415ee18131319309baad3a03eaeb82dc578528d20110bc9f27f42b606cce3",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/retake.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/retake.sh",
+    "bytes": 476,
+    "sha256": "0d26e0b9eed137c30fb7d32e2d28d023400971d468c1f94f36c975bae30feed3",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/retake2.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/retake2.sh",
+    "bytes": 234,
+    "sha256": "94fc41882c4a8793857bac8490a3e5667c18d433d5b41a60866c2c5fcef5a115",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/retake3.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/retake3.sh",
+    "bytes": 409,
+    "sha256": "41a1e011ca47e149cd7a767821cbf3495ff2c20380d0d02d4f0b70ed16f67475",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/e1m1.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/e1m1.keys",
+    "bytes": 2687,
+    "sha256": "de7113a2bf8c1d849a40c5130e69e8626a73cac288513b1c3dec08ac5bfeca68",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/e1m1.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/e1m1.txt",
+    "bytes": 386,
+    "sha256": "b6b4f92c089e2c09046ee55afa7b64fe549bfd6e1ab1b745a594721cd4092dcd",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/e1m2.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/e1m2.keys",
+    "bytes": 2662,
+    "sha256": "597fda06a476571b0b25bee311f5624a35ff665f32797940a0c9e089f49a3032",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/e1m2.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/e1m2.txt",
+    "bytes": 308,
+    "sha256": "75069b031ebb2cf9b189e78767b8b2f771914a45d1db76ee183ca1fb1109ee5f",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/e1m8.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/e1m8.keys",
+    "bytes": 3377,
+    "sha256": "23b7aa712554fa59b98d52a00e7edda75a177123cf514dfc4c3d9a582a8b6efc",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/e1m8.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/e1m8.txt",
+    "bytes": 395,
+    "sha256": "fd724a811b4d0c50cf4c297e66e58aec3e266f66ad8a5303fc1793d0a8ddb4b7",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/ehz.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/ehz.txt",
+    "bytes": 6877,
+    "sha256": "bad888260cd8702532c278f806f0dd7becda53af4df5d238bf602860d8a48574",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/hero110.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/hero110.keys",
+    "bytes": 3015,
+    "sha256": "58e05bcfe1e8510c0a83a72d7b591e94e4a8c0bddc833ee5de328768a0a4989b",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/hero110.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/hero110.txt",
+    "bytes": 467,
+    "sha256": "299b0ce570fe2410a596c84fd854f03a4f90fbb289172564fbecc890d7548717",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/hero170.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/hero170.keys",
+    "bytes": 3015,
+    "sha256": "685f819cb6798f32dfc6d90e93232525ccd5beaf7eed7b365f1b29efad402641",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/hero170.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/hero170.txt",
+    "bytes": 467,
+    "sha256": "292eae47c1a2062a81cebcb853fad9833acfc52a2c52a4834d6caa6c184e83cc",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/hero230.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/hero230.keys",
+    "bytes": 2982,
+    "sha256": "46ee809e35391165fccbd571320757c7c6090ff6a0b06401e2e4728979ba2fea",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/hero230.txt",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/hero230.txt",
+    "bytes": 467,
+    "sha256": "fc68aa9f946d82d5f467ada42f4f4012c90c9281674d11ef3f48e07a137aa5b4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/m2.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/m2.keys",
+    "bytes": 388,
+    "sha256": "a66383bb17fb2e3d6636d9431889e8d182d64dae7ce7b8b64640cd39409e47ca",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/m3.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/m3.keys",
+    "bytes": 421,
+    "sha256": "c44e0ed776aacb29fa152a9a1b70876b97136d8bb8eee2e0f5ac4f39511c4b2c",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/routes/m4.keys",
+    "root": "will-it-run/showcase",
+    "original_path": "source/routes/m4.keys",
+    "bytes": 388,
+    "sha256": "74538d8bfbd6e22d75374f4144254ef74aff81e8a3e6295dc594473e8b7c1905",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/shots.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/shots.py",
+    "bytes": 980,
+    "sha256": "3a9eee6115b9aeb1fe9d1a81f1b8c04e9fbd62d44b32c76311c6d82e8d0c5c4d",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/spec/will-it-run.toml",
+    "root": "will-it-run/showcase",
+    "original_path": "source/spec/will-it-run.toml",
+    "bytes": 12708,
+    "sha256": "37db20a46b101d4e1287d0dd883a2c67d38a58e8a3bfba20901c767be986c155",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/still9.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/still9.sh",
+    "bytes": 791,
+    "sha256": "eb1154edebc524e29f6928b0f8c7352506f59b1db42da827a6935ac8228b30c4",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/take.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/take.sh",
+    "bytes": 567,
+    "sha256": "66ae4ef3ddfc494d56efc0e6ccc70bc399aeca5e6007814812961fe9a9d46e73",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/take2.sh",
+    "root": "will-it-run/showcase",
+    "original_path": "source/take2.sh",
+    "bytes": 568,
+    "sha256": "b34e6e6c970580f27e3ac77c667642a056768b59dd118d015ac0fc09601329d5",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/sources/source/tempo.py",
+    "root": "will-it-run/showcase",
+    "original_path": "source/tempo.py",
+    "bytes": 1132,
+    "sha256": "552d00b909bb1f22111456567397c8e9ba8ac0860a914919c3e036fe522f1e36",
+    "snapshot": "byte-copy"
+  },
+  {
+    "path": "projects/will-it-run/README.md",
+    "root": "will-it-run/archive",
+    "original_path": "README.md",
+    "bytes": 2940,
+    "sha256": "6ecaf814dc5d0386eb6a7df6850b6c3c92b825d72a8365c9710891d32a9ba7ae",
+    "snapshot": "authored in this archive"
   }
 ]

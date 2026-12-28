@@ -1,0 +1,570 @@
+# Mod showcase: Will It Run? (27 December 2026). Written by gen.py; 1 beat = 1 output frame.
+day = 27
+bonus = true
+bonus_label = "WILL IT RUN?"
+bonus_size = 196
+bonus_size_9_16 = 150
+file_tag = "will-it-run"
+feature = "Will It Run?"
+kicker = "OPENGGF 0.8 EXAMPLE MOD"
+card_title = "Mod Showcase"
+card_sub = "Doom, as an OpenGGF mod"
+card_after = 3
+out_16x9 = "../out/will-it-run-16x9.mp4"
+out_9x16 = "../out/will-it-run-9x16.mp4"
+intro_beats = 147
+exit_beats = 270
+workers = 4
+linear_audio = true
+lufs = -15.0
+true_peak = -1.5
+shot_margin = 0
+
+[card_faces]
+a = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/spec/face-doom.png"
+b = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/spec/face-sonic.png"
+box = [184, 193, 218, 223]
+at = 62
+dur = 40
+
+[exit]
+line1 = "IN OPENGGF"
+line2 = "0.8"
+date = "OUT NOW"
+disclaimer = "An example mod. Fan-made and free. Not affiliated with SEGA or id Software. Bring your own ROMs and Doom WAD."
+
+[music]
+bed = "bed.wav"
+bpm = 3600.0
+first = 0.0
+gain = 1.0
+fade_out = 0.8
+sfx_gain = 0.62
+sfx_fade_ms = 16
+duck_db = 0.0
+
+[stingers]
+intro = "../hs/audio/s2-sfx-bc-paced.wav"
+intro_frame = 2
+intro_gain = 0.9
+exit = "../hs/audio/s2-sfx-c3-paced.wav"
+exit_gain = 0.9
+
+[[cue]]
+frame = 202
+path = "/mnt/LinuxBulk/Media/Project-Captures/OGGF/will-it-run-2026-12-24/dpcm-shotgun.wav"
+gain = 0.62
+
+[sources.ehz]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-ehz/frames"
+offset = 0
+scale = 1
+shots = [[0, 330]]
+shot_margin = 0
+
+[sources.d2doom]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-d2-doom/frames"
+offset = 0
+scale = 1
+shots = [[0, 421]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-d2-doom/sfx.wav"
+
+[sources.d2sonic]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/x-d2-sonic/frames"
+offset = 0
+scale = 1
+shots = [[0, 1421]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/x-d2-sonic/sfx.wav"
+
+[sources.e1m1]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-e1m1/frames"
+offset = 0
+scale = 1
+shots = [[0, 401]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-e1m1/sfx.wav"
+
+[sources.d1a]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-d1a-doom/frames"
+offset = 0
+scale = 1
+shots = [[0, 641]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/t-d1a-doom/sfx.wav"
+
+[sources.hero]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/x-hero/frames"
+offset = 0
+scale = 1
+shots = [[0, 961]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/x-hero/sfx.wav"
+
+[sources.e1m2]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/x-e1m2/frames"
+offset = 0
+scale = 1
+shots = [[0, 501]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/x-e1m2/sfx.wav"
+
+[sources.d1sonic]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/u-d1-sonic/frames"
+offset = 0
+scale = 1
+shots = [[0, 1781]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/u-d1-sonic/sfx.wav"
+
+[sources.d3sonic]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/u-d3-sonic/frames"
+offset = 0
+scale = 1
+shots = [[0, 441]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/u-d3-sonic/sfx.wav"
+
+[sources.e1m8]
+frames = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/u-e1m8/frames"
+offset = 0
+scale = 1
+shots = [[0, 2571]]
+shot_margin = 0
+sfx = "/home/farrell/scratch/agent-tmp/runtime/task-Mq6nESEW/cap/u-e1m8/sfx.wav"
+
+[[segment]]
+kind = "single"
+beats = 204
+caption_anchor_16_9 = "top"
+freeze_tail = true
+comment = { from = 8, pos_16_9 = [960, 760], pos_9_16 = [540, 372] }
+  [[segment.clip]]
+  source = "ehz"
+  start = 46
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[36, 0, 266, 224]]
+  win_y = 524
+  win_gap = 4
+[[segment]]
+kind = "single"
+beats = 114
+transition = "melt"
+wipe_frames = 64
+caption_anchor_16_9 = "top"
+  [[segment.clip]]
+  source = "d2doom"
+  start = 166
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[92, 8, 308, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO2 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+  from = 64
+[[segment]]
+kind = "single"
+beats = 115
+transition = "sweep"
+wipe_frames = 26
+caption_anchor_16_9 = "top"
+  [[segment.clip]]
+  source = "d2sonic"
+  start = 1280
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[92, 8, 308, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO2 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 262
+tag = "DOOM, AS A MOD"
+line = "The whole shareware episode"
+  [[segment.clip]]
+  source = "e1m1"
+  start = 18
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[104, 8, 320, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 278
+tag = "ID'S OWN DEMO"
+line = "Recorded in the 90s, still in sync"
+  [[segment.clip]]
+  source = "d1a"
+  start = 30
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[50, 8, 266, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO1 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 295
+tag = "MEGA DRIVE SOUND"
+line = "Its songs, on FM, PSG and drums"
+sfx_join = true
+  [[segment.clip]]
+  source = "d1a"
+  start = 308
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[50, 8, 266, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO1 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 262
+tag = "OPTIONS"
+line = "Turn on the Sonic look"
+  [[segment.clip]]
+  source = "hero"
+  start = 62
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[68, 8, 284, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 264
+tag = "GREEN HILL"
+line = "Every level is now a Sonic zone"
+sfx_join = true
+  [[segment.clip]]
+  source = "hero"
+  start = 324
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[68, 8, 284, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 240
+tag = "CHEMICAL PLANT"
+line = "Zombies are Motobugs"
+  [[segment.clip]]
+  source = "e1m2"
+  start = 100
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[60, 8, 276, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 228
+tag = "ANGEL ISLAND"
+line = "Demons are Rhinobots"
+  [[segment.clip]]
+  source = "d2sonic"
+  start = 2
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[150, 8, 366, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO2 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 216
+tag = "HYDROCITY"
+line = "Imps are Coconuts"
+sfx_gain = 1.25
+  [[segment.clip]]
+  source = "d1sonic"
+  start = 14
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[60, 8, 276, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO1 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 288
+tag = "THE SHOTGUN"
+line = "Its sound is an old OpenGGF bug"
+sfx_join = true
+sfx_gain = 1.25
+  [[segment.clip]]
+  source = "d1sonic"
+  start = 230
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[60, 8, 276, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO1 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "framed"
+beats = 216
+tag = "LAVA REEF"
+line = "Sergeants are Crabmeat"
+freeze_tail = true
+  [[segment.clip]]
+  source = "d3sonic"
+  start = 224
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[120, 8, 336, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "RECORDED DEMO"
+  sub = "DEMO3 from the shareware WAD"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "From the shareware WAD"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "single"
+beats = 125
+transition = "melt"
+wipe_frames = 60
+caption_anchor_16_9 = "top"
+  [[segment.clip]]
+  source = "e1m8"
+  start = 50
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[92, 8, 308, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+  from = 60
+[[segment]]
+kind = "single"
+beats = 260
+tag = "DEATH EGG"
+line = "Two Mecha Sonics guard the end"
+caption_anchor_16_9 = "top"
+  [[segment.clip]]
+  source = "e1m8"
+  start = 1760
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[96, 8, 312, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "single"
+beats = 260
+caption_anchor_16_9 = "top"
+sfx_join = true
+  [[segment.clip]]
+  source = "e1m8"
+  start = 2020
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[96, 8, 312, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "label"
+  text = "SCRIPTED INPUT"
+  sub = "Level and weapon cheats on"
+  colour = "navy"
+  size = 30
+  size_9_16 = 50
+  sub_9_16 = "Level and weapon cheats on"
+  pos_16_9 = [-40, 40]
+  pos_9_16 = [-116, 200]
+[[segment]]
+kind = "single"
+beats = 210
+caption_anchor_16_9 = "top"
+sfx_join = true
+  [[segment.clip]]
+  source = "e1m8"
+  start = 2280
+  cam = [200, 112]
+  zoom = 4.8
+  win_v = [[96, 8, 312, 192], [40, 192, 360, 224]]
+  win_y = 524
+  win_gap = 4
+  [[segment.overlay]]
+  kind = "text"
+  text = "DOOM RUNS."
+  colour = "white"
+  italic = true
+  size = 190
+  size_9_16 = 150
+  enter = "slam"
+  dur = 6
+  from = 14
+  until_end = 16
+  pos_16_9 = ["centre", 330]
+  pos_9_16 = ["centre", 280]
+  [[segment.overlay]]
+  kind = "text"
+  text = "SONIC SHOULD HAVE."
+  colour = "yellow"
+  italic = true
+  size = 190
+  size_9_16 = 104
+  enter = "slam"
+  dur = 6
+  from = 62
+  until_end = 16
+  pos_16_9 = ["centre", 520]
+  pos_9_16 = ["centre", 420]
+[[overlay]]
+kind = "text"
+text = "SÍ."
+colour = "white"
+italic = true
+size = 230
+size_9_16 = 176
+enter = "slam"
+dur = 6
+range = [250, 322]
+pos_16_9 = ["centre", 300]
+pos_9_16 = ["centre", 396]
+[[overlay]]
+kind = "text"
+text = "Y CON SONIC."
+colour = "yellow"
+italic = true
+size = 210
+size_9_16 = 150
+enter = "slam"
+dur = 6
+range = [340, 429]
+pos_16_9 = ["centre", 300]
+pos_9_16 = ["centre", 410]

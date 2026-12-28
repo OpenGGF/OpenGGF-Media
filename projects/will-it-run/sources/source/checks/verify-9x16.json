@@ -1,0 +1,82 @@
+{
+ "file": "hs/work/will-it-run/will-it-run-9x16.mp4",
+ "probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "nb_frames": "4254"
+   },
+   {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "nb_frames": "3325"
+   }
+  ],
+  "format": {
+   "duration": "70.900000",
+   "size": "143759478"
+  }
+ },
+ "decode_ok": true,
+ "frames": 4254,
+ "lufs_i": -15.1,
+ "true_peak": -1.9,
+ "flash": {
+  "transitions": [
+   432,
+   1020,
+   1071,
+   1285,
+   1296,
+   1708,
+   2180,
+   2603,
+   2654,
+   2868,
+   2879,
+   2917,
+   2944,
+   3693
+  ],
+  "pairs": 3,
+  "worst_per_second": 2,
+  "red_jumps": [
+   973
+  ],
+  "red_worst_per_second": 1,
+  "max_dluma": 34.8
+ },
+ "cadence": {
+  "checked": {
+   "ehz@46": 170,
+   "d2doom@166": 80,
+   "d2sonic@1280": 81,
+   "e1m1@18": 228,
+   "d1a@30": 244,
+   "d1a@308": 261,
+   "hero@62": 228,
+   "hero@324": 230,
+   "e1m2@100": 206,
+   "d2sonic@2": 194,
+   "d1sonic@14": 182,
+   "d1sonic@230": 254,
+   "d3sonic@224": 182,
+   "e1m8@50": 91,
+   "e1m8@1760": 226,
+   "e1m8@2020": 226,
+   "e1m8@2280": 176
+  },
+  "off": 0,
+  "first_off": []
+ }
+}

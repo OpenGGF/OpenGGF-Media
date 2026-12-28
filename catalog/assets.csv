@@ -16704,3 +16704,45 @@ tractor-factor,tractor-factor/advent,delivery/thumbnails/A-Roadworthy-9x16.png,t
 tractor-factor,tractor-factor/advent,delivery/thumbnails/B-Emergency-Duck-9x16.png,thumbnail candidate,763717,1
 tractor-factor,tractor-factor/advent,delivery/thumbnails/C-Tractor-Factor-9x16.png,thumbnail candidate,750519,1
 tractor-factor,tractor-factor/advent,review/9x16/*.jpg,playback contact sheets and cut checks,9186907,12
+will-it-run,will-it-run/showcase,source/checks/ba3.png,check sheet,146891,1
+will-it-run,will-it-run/showcase,source/checks/ba4.png,check sheet,313147,1
+will-it-run,will-it-run/showcase,source/hs/audio/s2-sfx-bc-paced.wav,game audio stem or render,278444,1
+will-it-run,will-it-run/showcase,source/hs/audio/s2-sfx-c3-paced.wav,game audio stem or render,204844,1
+will-it-run,will-it-run/showcase,source/spec/bed.wav,game audio stem or render,13900844,1
+will-it-run,will-it-run/showcase,source/spec/face-doom.png,extracted status-bar face,35587,1
+will-it-run,will-it-run/showcase,source/spec/face-sonic.png,extracted status-bar face,23840,1
+will-it-run,will-it-run/showcase,source/takes/t-d1a-doom/sfx.wav,game audio stem or render,2051244,1
+will-it-run,will-it-run/showcase,source/takes/t-d2-doom/sfx.wav,game audio stem or render,1347244,1
+will-it-run,will-it-run/showcase,source/takes/t-d3-doom/sfx.wav,game audio stem or render,1411244,1
+will-it-run,will-it-run/showcase,source/takes/t-e1m1/sfx.wav,game audio stem or render,1283244,1
+will-it-run,will-it-run/showcase,source/takes/t-ehz/audio.wav,game audio stem or render,1056044,1
+will-it-run,will-it-run/showcase,source/takes/t-ehz/state.csv,capture state log,25489,1
+will-it-run,will-it-run/showcase,source/takes/t-ehz-sfx/audio.wav,game audio stem or render,1056044,1
+will-it-run,will-it-run/showcase,source/takes/t-ehz-sfx/state.csv,capture state log,25489,1
+will-it-run,will-it-run/showcase,source/takes/u-d1-sonic/sfx.wav,game audio stem or render,5699244,1
+will-it-run,will-it-run/showcase,source/takes/u-d3-sonic/sfx.wav,game audio stem or render,1411244,1
+will-it-run,will-it-run/showcase,source/takes/u-e1m8/sfx.wav,game audio stem or render,8227244,1
+will-it-run,will-it-run/showcase,source/takes/x-d2-sonic/sfx.wav,game audio stem or render,4547244,1
+will-it-run,will-it-run/showcase,source/takes/x-e1m2/sfx.wav,game audio stem or render,1603244,1
+will-it-run,will-it-run/showcase,source/takes/x-hero/sfx.wav,game audio stem or render,3075244,1
+will-it-run,will-it-run/showcase,thumbnails/thumb-16x9-a.png,thumbnail,496487,1
+will-it-run,will-it-run/showcase,thumbnails/thumb-16x9-b.png,thumbnail,574489,1
+will-it-run,will-it-run/showcase,thumbnails/thumb-16x9-c.png,thumbnail,199170,1
+will-it-run,will-it-run/showcase,thumbnails/thumb-9x16-a.png,thumbnail,159620,1
+will-it-run,will-it-run/showcase,thumbnails/thumb-9x16-b.png,thumbnail,186860,1
+will-it-run,will-it-run/showcase,thumbnails/thumb-9x16-c.png,thumbnail,164670,1
+will-it-run,will-it-run/showcase,thumbnails/thumbnails-contact.png,thumbnail,2164236,1
+will-it-run,will-it-run/showcase,will-it-run-16x9.mp4,finished film,147288464,1
+will-it-run,will-it-run/showcase,will-it-run-9x16.mp4,finished film,143759478,1
+will-it-run,will-it-run/showcase,source/takes/t-d1a-doom/frames/*.png,capture frame sequence,20193680,641
+will-it-run,will-it-run/showcase,source/takes/t-d2-doom/frames/*.png,capture frame sequence,16563574,421
+will-it-run,will-it-run/showcase,source/takes/t-d3-doom/frames/*.png,capture frame sequence,13715905,441
+will-it-run,will-it-run/showcase,source/takes/t-e1m1/frames/*.png,capture frame sequence,13242969,401
+will-it-run,will-it-run/showcase,source/takes/t-ehz-sfx/frames/*.png,capture frame sequence,3896353,330
+will-it-run,will-it-run/showcase,source/takes/t-ehz/frames/*.png,capture frame sequence,3896353,330
+will-it-run,will-it-run/showcase,source/takes/u-d1-sonic/frames/*.png,capture frame sequence,50809791,1781
+will-it-run,will-it-run/showcase,source/takes/u-d3-sonic/frames/*.png,capture frame sequence,11008624,441
+will-it-run,will-it-run/showcase,source/takes/u-e1m8/frames/*.png,capture frame sequence,61452827,2571
+will-it-run,will-it-run/showcase,source/takes/x-d2-sonic/frames/*.png,capture frame sequence,46853525,1421
+will-it-run,will-it-run/showcase,source/takes/x-e1m2/frames/*.png,capture frame sequence,11588202,501
+will-it-run,will-it-run/showcase,source/takes/x-hero/frames/*.png,capture frame sequence,27406177,961

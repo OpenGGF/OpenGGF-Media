@@ -1,0 +1,31 @@
+TITLE
+Mod Showcase: Will It Run? | OpenGGF
+
+DESCRIPTION
+@Redz-f3d asked in our comments: “Podrá correr doom?” Will it run Doom?
+
+Sí. Y con Sonic.
+
+*Will It Run?* is Doom as an OpenGGF mod. Bring a Doom WAD and it plays with its menus, map, saves and pad controls. The shareware WAD gives you the whole first episode.
+
+Then add your Sonic ROMs, and every level turns into a Sonic zone. Zombies become Motobugs, imps become Coconuts and demons become Rhinobots. Two Mecha Sonics are waiting at the end. The more of the Sonic games you have, the more zones there are.
+
+It's still Doom underneath, with the same maps, monsters and rules. One switch in the options takes you back, even in the middle of a level.
+
+Doom's songs play on the Mega Drive's sound chips. The shotgun in the Sonic look is an old friend, too. Our first sound engine had a bug that sounded just like one, so we remade the noise and gave it the job.
+
+The shareware WAD carries demos recorded in the 90s. They still play back in sync.
+
+---
+
+Will It Run? comes in OpenGGF-universal-all-mods.jar, the OpenGGF 0.8 download with all our mods. It needs Java 25. The mod starts switched off, so turn it on under MODS and choose Apply. It comes with no Doom or Sonic data, so you'll need your own WAD and ROMs. No Doom WAD? Freedoom is free, and it works.
+
+The video uses the shareware WAD. The E1M1, E1M2 and E1M8 scenes are scripted, with level and weapon cheats on.
+
+https://openggf.com/
+Join the OpenGGF Discord for help and project news.
+https://openggf.com/discord
+
+OpenGGF is a fan project with no connection to Sega or id Software, and it contains no game files. You'll need dumps of games you own.
+
+#SonicTheHedgehog #Doom #OpenGGF
