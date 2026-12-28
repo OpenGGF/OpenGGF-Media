@@ -4,7 +4,7 @@ Production sources for OpenGGF promotional reels, development highlights and mod
 showcases: plans, blueprints, capture/input scripts, edit lists, chapters,
 provenance and original DaVinci Resolve editing projects.
 
-**36 production groups · 10,109 preserved source files · approximately 217 GiB of
+**37 production groups · 10,161 preserved source files · approximately 217 GiB of
 external material catalogued.** The videos and raw captures remain external;
 this repository contains their production sources and location catalog.
 
@@ -12,6 +12,7 @@ this repository contains their production sources and location catalog.
 
 | Production | Sources | External asset/sequence entries |
 | --- | ---: | ---: |
+| [Will It Run? mod showcase: Doom inside OpenGGF](projects/will-it-run/) | 52 | 42 |
 | [Tractor Factor · Roadworthy?](projects/tractor-factor/) | 154 | 352 |
 | [MICA & TALON example mod showcase](projects/mica-and-talon/) | 2,122 | 1,164 |
 | [Hidden Palace highlights and capture sources](projects/hpz-highlights/) | 55 | 236 |

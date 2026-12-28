@@ -1,0 +1,24 @@
+keys 30:enter +30:escape +10:enter +10:enter +10:down +10:enter +90:i +4:d +4:k +4:f +4:a
+wait 30
+press 3
+go 1056 -3300
+go 1290 -3000
+go 1310 -2700
+go 1530 -2496
+use
+wait 45
+go 1600 -2496
+fight 240 1200
+go 1900 -2496
+fight 200 1200
+go 2100 -2640
+go 2480 -2640
+fight 60 900
+go 2700 -2640
+fight 120 900
+go 2940 -2830
+fight 90 900
+go 2990 -3020
+fight 600 1200
+go 3080 -3300
+fight 300 1200

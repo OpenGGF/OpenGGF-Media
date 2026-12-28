@@ -1,0 +1,28 @@
+keys 30:enter +30:escape +10:enter +10:enter +10:up +8:up +10:enter +90:i +4:d +4:c +4:l +4:e +4:v +4:1 +4:8 +90:i +4:d +4:k +4:f +4:a
+wait 40
+press 3
+go -78 -224
+use
+wait 60
+go 60 -224
+fight 420 700
+go 200 -224
+fight 240 900
+go 416 -200
+go 416 420
+go 416 580
+use
+wait 60
+go 416 900
+go 416 1500
+press 5
+go 416 2400
+face 90
+use
+wait 90
+go 416 2470
+wait 40
+use
+wait 85
+go 416 2600
+fight 1200 2500

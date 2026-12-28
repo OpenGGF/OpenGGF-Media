@@ -435,5 +435,15 @@
     "id": "tractor-factor/advent",
     "original": "~/Videos/OGGF/Promos/Tractor-Factor-20261224",
     "archive": "projects/tractor-factor/sources/advent"
+  },
+  {
+    "id": "will-it-run/showcase",
+    "original": "/mnt/LinuxBulk/Media/Project-Captures/OGGF/will-it-run-showcase-2026-12-27",
+    "archive": "projects/will-it-run/sources"
+  },
+  {
+    "id": "will-it-run/archive",
+    "original": "(authored in this archive)",
+    "archive": "projects/will-it-run"
   }
 ]

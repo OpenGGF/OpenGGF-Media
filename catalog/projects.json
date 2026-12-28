@@ -250,5 +250,12 @@
     "notes": "Advent bonus, 59.817 s in landscape and portrait at cacc2e9fb2. 20 controller recipes including three controlled spike runs. Farm safety film, 73.2 s. Signpost cut at ff0f508f7a with 17 controller recipes and four finish checks. Original cut at 6884299450 with 28 recipes and first workprint. Audio measured only.",
     "source_files": 154,
     "catalog_entries": 352
+  },
+  {
+    "id": "will-it-run",
+    "title": "Will It Run? mod showcase: Doom inside OpenGGF",
+    "notes": "Published on YouTube December 2026; 70.9 s in 16:9 and 9:16; sound measured only",
+    "source_files": 52,
+    "catalog_entries": 42
   }
 ]
